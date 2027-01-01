@@ -79,7 +79,7 @@ if __name__=='__main__':
                 for j,a in enumerate(L):
                     x=duz(oku(a),-23); w=np.flatnonzero(uniform_filter1d(np.abs(x),2400)>.02); x=x[w[0]:][:int((1.6 if s!='hepsi' else 1.0)*SR)].copy(); x[-4800:]*=np.linspace(1,0,4800); koy(H,x,c.get('son',c['t']+.4)+.08+j*.75)
     M=muzik(C,T); z=kk(uniform_filter1d(V**2,9600)); k=uniform_filter1d(np.clip(z/.03,0,1),12000); h=uniform_filter1d(np.clip(kk(uniform_filter1d(H**2,9600))/.02,0,1),12000)
-    M*=(1-.58*k)[:,None]*(1-.4*h)[:,None]; E*=1-.45*k; A=V>0; ak=z>.03
+    M*=(1-.58*k)[:,None]*(1-.4*h)[:,None]; E*=1-.78*k; A=V>0; ak=z>.03
     print('konuşma-müzik farkı dB',round(20*np.log10(np.sqrt((V[ak]**2).mean())/np.sqrt((M[ak]**2).mean())),1),'| konuşma-doğa',round(20*np.log10(np.sqrt((V[ak]**2).mean())/(np.sqrt((E[ak]**2).mean())+1e-6)),1),'| konuşma üstünde hayvan sesi sn',round(float(((np.abs(H)>.02)&ak).sum()/SR),2))
     d=int(.012*SR); X=np.stack([V+E+H,V+H+np.r_[np.zeros(d),E[:-d]]],1)+M; X[-SR:]*=np.linspace(1,0,SR)[:,None]; X=np.tanh(X/.85)*.85; sf.write(sys.argv[2],X,SR,subtype='PCM_16'); json.dump(C,open(sys.argv[1],'w'))
     print('süre',round(T,1),'tepe',round(float(np.abs(X).max()),2))
