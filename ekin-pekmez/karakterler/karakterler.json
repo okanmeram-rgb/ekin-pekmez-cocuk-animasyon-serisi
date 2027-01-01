@@ -1,0 +1,27 @@
+{
+  "stil": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face",
+  "karakterler": {
+    "EKIN": {
+      "seed": 50501,
+      "kimlik": "EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest",
+      "hareket_sinirlari": "lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words"
+    },
+    "PEKMEZ": {
+      "seed": 50502,
+      "kimlik": "PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail",
+      "hareket_sinirlari": "moves like a real cat, expressive face, does not speak, never touches the baby's face"
+    },
+    "YILDIZ": {
+      "seed": 50503,
+      "kimlik": "STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light",
+      "hareket_sinirlari": "floats slowly, light changes gradually over at least one second, never flashes"
+    }
+  },
+  "mekanlar": {
+    "SALON": "cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball",
+    "BAHCE": "lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light",
+    "AKSAM": "same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes",
+    "ODA": "baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear"
+  }
+}

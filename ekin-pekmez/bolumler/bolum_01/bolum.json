@@ -1,0 +1,637 @@
+{
+ "baslik": "Ekin ve Pekmez: Gizemli Işıklı Yıldız",
+ "genislik": 1920,
+ "yukseklik": 1080,
+ "fps": 24,
+ "hedef_sure": [
+  240,
+  300
+ ],
+ "konusma_hizi_karakter_sn": 13,
+ "orijinal_anlatim": {
+  "dosya": "ses/brielle_orijinal.m4a",
+  "baslangic": 0.0
+ },
+ "sahneler": [
+  {
+   "id": "S01",
+   "perde": "1 Kanca",
+   "mekan": "SALON",
+   "sure": 5,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "extreme close-up, slow push-in",
+   "aksiyon": "A small golden light glides slowly across the cat's face and is reflected in her eyes; her pupils widen, whiskers twitch, one ear turns",
+   "anlatim": "",
+   "efekt": "yumuşak çıngırak",
+   "gizli_detay": "Göz yansımasında yıldız şekli",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S02",
+   "perde": "1 Kanca",
+   "mekan": "SALON",
+   "sure": 5,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ"
+   ],
+   "kadraj": "medium two-shot at floor level",
+   "aksiyon": "The baby on his tummy lifts his head and giggles; the cat follows the moving golden light with her whole head, left to right",
+   "anlatim": "",
+   "efekt": "bebek kıkırtısı",
+   "gizli_detay": "Duvardaki çerçevede yıldız yok (finalde var)",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S03",
+   "perde": "2 Salon",
+   "mekan": "SALON",
+   "sure": 7,
+   "karakterler": [
+    "EKIN"
+   ],
+   "kadraj": "close-up, gentle arc",
+   "aksiyon": "The baby blinks, looks up at the light, mouth forms a small surprised O, then a big smile",
+   "anlatim": "Ekin ışığı gördü. Minik elini uzattı.",
+   "efekt": "",
+   "gizli_detay": "Ayıcığın gözünde ışık",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S04",
+   "perde": "2 Salon",
+   "mekan": "SALON",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "low angle tracking",
+   "aksiyon": "The cat crouches, wiggles her bottom and pounces softly on the light spot on the rug; the spot slips away",
+   "anlatim": "Pekmez de gördü! Hazır... ve hop!",
+   "efekt": "hop, pıt pıt pati",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S05",
+   "perde": "2 Salon",
+   "mekan": "SALON",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "medium static",
+   "aksiyon": "The cat lifts one paw, checks underneath, then the other paw, and looks puzzled at the camera",
+   "anlatim": "Aaa! Patisinin altında hiçbir şey yok!",
+   "efekt": "komik pizzicato",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S06",
+   "perde": "2 Salon",
+   "mekan": "SALON",
+   "sure": 7,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ"
+   ],
+   "kadraj": "medium two-shot",
+   "aksiyon": "The light spot rests on the tip of the cat's own tail; the baby laughs and points; the cat slowly turns and sees it",
+   "anlatim": "Ekin güldü. Çünkü ışık tam Pekmez'in kuyruğundaydı!",
+   "efekt": "bebek kahkahası",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S07",
+   "perde": "2 Salon",
+   "mekan": "SALON",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "wide, slow pan",
+   "aksiyon": "The cat trots in one calm circle after her fluffy tail; the light hops off and slides to the open garden door",
+   "anlatim": "Işık kapıya doğru süzüldü.",
+   "efekt": "tatlı ıslık melodisi",
+   "gizli_detay": "Topun deseni yıldıza benzer",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S08",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 8,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ"
+   ],
+   "kadraj": "wide establishing, slow crane down",
+   "aksiyon": "An adult's arms, face out of frame, settle the baby tummy-down on the thick quilt; the cat walks beside them with her tail up",
+   "anlatim": "Annesi, Ekin'i bahçedeki yumuşak örtüye yatırdı. Pekmez de yanlarına geldi.",
+   "efekt": "kuş sesleri, hafif rüzgâr",
+   "gizli_detay": "Saksıda küçük yıldız kabartması",
+   "gecis": "erime"
+  },
+  {
+   "id": "S09",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "Golden dust drifts down onto the cat's pink nose; she goes cross-eyed looking at it",
+   "anlatim": "Pekmez'in burnuna pırıl pırıl bir toz kondu.",
+   "efekt": "ince çan",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S10",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 5,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "close-up, tiny handheld",
+   "aksiyon": "The cat builds up to a sneeze, sneezes softly and a little puff of golden dust floats up; she looks astonished",
+   "anlatim": "Ha... ha... hapşuu!",
+   "efekt": "minik hapşırık",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S11",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 6,
+   "karakterler": [
+    "EKIN"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "The baby kicks his legs and laughs, golden specks drifting past his face",
+   "anlatim": "Ekin buna bayıldı!",
+   "efekt": "bebek kahkahası",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S12",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 8,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ"
+   ],
+   "kadraj": "medium, slow push-in to flower bed",
+   "aksiyon": "Behind the sunflowers something glows softly; the leaves rustle; baby and cat look at each other, then at the flowers",
+   "anlatim": "Çiçeklerin arkasında bir şey parlıyor. Sence ne olabilir?",
+   "efekt": "yaprak hışırtısı",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S13",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "tracking behind the cat",
+   "aksiyon": "The cat tiptoes toward the sunflowers with exaggerated careful steps; a butterfly lifts off",
+   "anlatim": "Bir kelebek mi? Hayır, kelebek değil.",
+   "efekt": "parmak ucu pizzicato",
+   "gizli_detay": "Kelebeğin kanadında yıldız beneği",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S14",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "close-up through leaves",
+   "aksiyon": "The cat peeks between the leaves; a round snail with a shiny shell slowly looks back at her",
+   "anlatim": "Salyangoz mu? Merhaba salyangoz! Ama o da değil.",
+   "efekt": "komik nota",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S15",
+   "perde": "3 Bahçe ipuçları",
+   "mekan": "BAHCE",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "point of view, slow push-in",
+   "aksiyon": "The leaves part slowly; warm golden light grows gently and fills the frame softly",
+   "anlatim": "Peki o zaman... kim bu?",
+   "efekt": "yükselen arp",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S16",
+   "perde": "4 Tanışma",
+   "mekan": "BAHCE",
+   "sure": 8,
+   "karakterler": [
+    "YILDIZ"
+   ],
+   "kadraj": "close-up, slow push-in",
+   "aksiyon": "The tiny star sits in a daisy, shyly peeks over a petal, opens its eyes and smiles a little",
+   "anlatim": "Bu, minicik bir yıldızdı!",
+   "efekt": "sihirli çan akoru",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S17",
+   "perde": "4 Tanışma",
+   "mekan": "BAHCE",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "two-shot profile",
+   "aksiyon": "The cat and star stare nose to point; the cat's fur puffs up in surprise and then settles; the star copies her and puffs up too",
+   "anlatim": "Pekmez şaşırdı. Yıldız da şaşırdı!",
+   "efekt": "kısa ksilofon",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S18",
+   "perde": "4 Tanışma",
+   "mekan": "BAHCE",
+   "sure": 7,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "medium wide, slow tracking",
+   "aksiyon": "The star floats slowly beside the walking cat, back to the baby on the quilt",
+   "anlatim": "Yıldız, Pekmez'in peşinden Ekin'e doğru süzüldü.",
+   "efekt": "süzülme sesi",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S19",
+   "perde": "4 Tanışma",
+   "mekan": "BAHCE",
+   "sure": 7,
+   "karakterler": [
+    "EKIN",
+    "YILDIZ"
+   ],
+   "kadraj": "close-up two-shot",
+   "aksiyon": "The star hovers at arm's length above the quilt; the baby reaches with open fingers; warm light on his face",
+   "anlatim": "Merhaba küçük yıldız!",
+   "efekt": "bebek agusu",
+   "gizli_detay": "Yıldızın bir ucu biraz soluk",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S20",
+   "perde": "4 Tanışma",
+   "mekan": "BAHCE",
+   "sure": 7,
+   "karakterler": [
+    "YILDIZ"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "The star's light slowly becomes dimmer and its smile turns a little wistful; it looks up to the sky",
+   "anlatim": "Ama yıldızın ışığı azalıyordu. Evini, gökyüzünü özlemişti.",
+   "efekt": "yumuşak çello",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S21",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "wide, sky turning lavender",
+   "aksiyon": "Blue hour begins; baby, cat and the dim star together on the quilt with the adult's lap beside them",
+   "anlatim": "Akşam oluyordu. Yıldızın gökyüzüne çıkması için parlaması gerekiyordu.",
+   "efekt": "cırcır böceği, çok hafif",
+   "gizli_detay": "Gökte yıldız biçimli boşluk",
+   "gecis": "erime"
+  },
+  {
+   "id": "S22",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "medium",
+   "aksiyon": "The cat thinks with a tilted head, then blows gently toward the star; only its tip moves",
+   "anlatim": "Pekmez üfledi. Olmadı.",
+   "efekt": "hafif üfleme",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S23",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "medium",
+   "aksiyon": "The cat polishes the star with her fluffy tail like a duster; the star giggles but stays dim",
+   "anlatim": "Kuyruğuyla parlattı. Gıdıklandı, ama yine olmadı.",
+   "efekt": "tüy süpürme, minik kıkırtı",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S24",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "medium, comic timing",
+   "aksiyon": "The cat puts a daisy on her head and poses proudly; the daisy slides over one eye",
+   "anlatim": "Sonra başına bir papatya koydu. Ta-daa!",
+   "efekt": "ta-daa kornosu",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S25",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 6,
+   "karakterler": [
+    "EKIN"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "The baby pauses, eyes wide, then bursts into a delighted laugh",
+   "anlatim": "Ve Ekin... kahkaha attı!",
+   "efekt": "bebek kahkahası",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S26",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "YILDIZ"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "As the baby laughs, the star's glow grows gradually brighter and warmer; the star looks at itself in wonder",
+   "anlatim": "Aaa! Yıldız parladı! Gördün mü?",
+   "efekt": "yükselen çan dizisi",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S27",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 8,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "medium group shot, slow arc",
+   "aksiyon": "Cat, baby and star look at each other; the cat understands and her face lights up",
+   "anlatim": "Yıldızı parlatan şey neymiş? Ekin'in gülüşü!",
+   "efekt": "sıcak yaylılar",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S28",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "montage-like medium",
+   "aksiyon": "The cat rolls onto her back, paws in the air, and peeks upside down",
+   "anlatim": "Pekmez yuvarlandı, baş aşağı baktı.",
+   "efekt": "komik kaydırak notası",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S29",
+   "perde": "5 Gülüş ışığı",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "wide",
+   "aksiyon": "The baby laughs and kicks; the star's light grows slowly and lights the sunflowers and the quilt in gold",
+   "anlatim": "Ekin güldükçe yıldız parladı. Parladı... parladı!",
+   "efekt": "müzik doruğa çıkar",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S30",
+   "perde": "6 Veda",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "EKIN",
+    "YILDIZ"
+   ],
+   "kadraj": "close-up two-shot",
+   "aksiyon": "The star floats down and rests lightly in the baby's open hand; he looks at it calmly",
+   "anlatim": "Yıldız, Ekin'in avucuna kondu. Sıcacıktı.",
+   "efekt": "müzik yumuşar",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S31",
+   "perde": "6 Veda",
+   "mekan": "AKSAM",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "The star gently touches the cat's nose; the cat closes her eyes happily",
+   "anlatim": "Pekmez'in burnuna da minik bir teşekkür bıraktı.",
+   "efekt": "mırıldama",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S32",
+   "perde": "6 Veda",
+   "mekan": "AKSAM",
+   "sure": 8,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ",
+    "YILDIZ"
+   ],
+   "kadraj": "low angle, slow crane up",
+   "aksiyon": "The star rises slowly with a soft trail of golden dust; baby and cat look up from the quilt",
+   "anlatim": "Sonra yavaşça yükseldi. Yukarı... daha yukarı...",
+   "efekt": "yükselen arp",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S33",
+   "perde": "6 Veda",
+   "mekan": "AKSAM",
+   "sure": 8,
+   "karakterler": [
+    "YILDIZ"
+   ],
+   "kadraj": "wide sky, slow tilt up",
+   "aksiyon": "The star glides among other small stars that softly brighten to welcome it, and settles into the empty place",
+   "anlatim": "Gökyüzünde onu bekleyen arkadaşları vardı. Yıldız evine dönmüştü!",
+   "efekt": "koro pedi",
+   "gizli_detay": "Takımyıldızı kedi biçiminde",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S34",
+   "perde": "6 Veda",
+   "mekan": "AKSAM",
+   "sure": 7,
+   "karakterler": [
+    "YILDIZ"
+   ],
+   "kadraj": "close-up in the sky",
+   "aksiyon": "The star turns to the camera, smiles warmly and slowly closes and opens one eye",
+   "anlatim": "Ve onlara kocaman gülümsedi.",
+   "efekt": "tek çan",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S35",
+   "perde": "7 Oda ve ipucu",
+   "mekan": "ODA",
+   "sure": 8,
+   "karakterler": [
+    "EKIN",
+    "PEKMEZ"
+   ],
+   "kadraj": "medium, slow push-in",
+   "aksiyon": "The baby in an adult's arms, face out of frame, in front of the closed window; the cat sits on the floor beside them looking at the sky",
+   "anlatim": "Eve döndüler. Ekin pencereden gökyüzüne baktı.",
+   "efekt": "ninni müzik kutusu",
+   "gizli_detay": "Çerçevedeki resimde artık yıldız var",
+   "gecis": "erime"
+  },
+  {
+   "id": "S36",
+   "perde": "7 Oda ve ipucu",
+   "mekan": "ODA",
+   "sure": 7,
+   "karakterler": [
+    "EKIN"
+   ],
+   "kadraj": "close-up",
+   "aksiyon": "The baby yawns, eyelids heavy, one last little smile; a soft golden light touches his cheek",
+   "anlatim": "İyi geceler küçük yıldız. İyi geceler Ekin.",
+   "efekt": "bebek esnemesi",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S37",
+   "perde": "7 Oda ve ipucu",
+   "mekan": "ODA",
+   "sure": 6,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "medium, calm",
+   "aksiyon": "The cat curls up on her round bed and wraps her fluffy tail around herself",
+   "anlatim": "İyi geceler Pekmez.",
+   "efekt": "mırıldama",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S38",
+   "perde": "7 Oda ve ipucu",
+   "mekan": "ODA",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "close-up on the floor beside the cat bed",
+   "aksiyon": "A tiny silver-blue glow appears on the rug; the cat opens one eye",
+   "anlatim": "Ama o da ne?",
+   "efekt": "gizemli tek nota",
+   "gizli_detay": "",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S39",
+   "perde": "7 Oda ve ipucu",
+   "mekan": "ODA",
+   "sure": 7,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "close-up, slow push-in",
+   "aksiyon": "The cat gently uncovers a tiny crescent-moon-shaped key that glows softly blue",
+   "anlatim": "Ay şeklinde, minicik bir anahtar! Acaba neyi açıyor?",
+   "efekt": "soru işareti melodisi",
+   "gizli_detay": "Anahtarın halkası Pekmez'in patisi biçiminde",
+   "gecis": "kesme"
+  },
+  {
+   "id": "S40",
+   "perde": "7 Oda ve ipucu",
+   "mekan": "ODA",
+   "sure": 8,
+   "karakterler": [
+    "PEKMEZ"
+   ],
+   "kadraj": "slow pull-out through the closed window to the starry sky",
+   "aksiyon": "The cat looks at the key, then at the moon; the camera drifts back to the calm starry sky, leaving empty space for the title",
+   "anlatim": "Bunu da bir sonraki masalda öğreneceğiz.",
+   "efekt": "tema müziği kapanış",
+   "gizli_detay": "Ayda küçük bir kapı",
+   "gecis": "kesme"
+  }
+ ]
+}

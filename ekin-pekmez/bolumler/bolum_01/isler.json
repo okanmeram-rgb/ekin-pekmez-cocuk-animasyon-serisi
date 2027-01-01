@@ -1,0 +1,618 @@
+[
+ {
+  "cikti": "klipler/S01.mp4",
+  "ilk_kare": "anakareler/S01.png",
+  "sure": 5.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: extreme close-up, slow push-in. Action: A small golden light glides slowly across the cat's face and is reflected in her eyes; her pupils widen, whiskers twitch, one ear turns. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S02.mp4",
+  "ilk_kare": "anakareler/S02.png",
+  "sure": 5.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium two-shot at floor level. Action: The baby on his tummy lifts his head and giggles; the cat follows the moving golden light with her whole head, left to right. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S03_p1.mp4",
+  "ilk_kare": "anakareler/S03.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up, gentle arc. Action: The baby blinks, looks up at the light, mouth forms a small surprised O, then a big smile. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S03_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S03_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up, gentle arc. Action: The baby blinks, looks up at the light, mouth forms a small surprised O, then a big smile. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S04_p1.mp4",
+  "ilk_kare": "anakareler/S04.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: low angle tracking. Action: The cat crouches, wiggles her bottom and pounces softly on the light spot on the rug; the spot slips away. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S04_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S04_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: low angle tracking. Action: The cat crouches, wiggles her bottom and pounces softly on the light spot on the rug; the spot slips away. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S05_p1.mp4",
+  "ilk_kare": "anakareler/S05.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium static. Action: The cat lifts one paw, checks underneath, then the other paw, and looks puzzled at the camera. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S05_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S05_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium static. Action: The cat lifts one paw, checks underneath, then the other paw, and looks puzzled at the camera. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S06_p1.mp4",
+  "ilk_kare": "anakareler/S06.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium two-shot. Action: The light spot rests on the tip of the cat's own tail; the baby laughs and points; the cat slowly turns and sees it. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S06_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S06_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium two-shot. Action: The light spot rests on the tip of the cat's own tail; the baby laughs and points; the cat slowly turns and sees it. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S07_p1.mp4",
+  "ilk_kare": "anakareler/S07.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: wide, slow pan. Action: The cat trots in one calm circle after her fluffy tail; the light hops off and slides to the open garden door. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S07_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S07_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: cozy sunlit living room, cream fluffy rug, blue-grey cushions, green plants, wooden shelf, teddy bear toy and a cream and blue fabric ball. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: wide, slow pan. Action: The cat trots in one calm circle after her fluffy tail; the light hops off and slides to the open garden door. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S08_p1.mp4",
+  "ilk_kare": "anakareler/S08.png",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: wide establishing, slow crane down. Action: An adult's arms, face out of frame, settle the baby tummy-down on the thick quilt; the cat walks beside them with her tail up. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S08_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S08_p1.mp4",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: wide establishing, slow crane down. Action: An adult's arms, face out of frame, settle the baby tummy-down on the thick quilt; the cat walks beside them with her tail up. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S09_p1.mp4",
+  "ilk_kare": "anakareler/S09.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up. Action: Golden dust drifts down onto the cat's pink nose; she goes cross-eyed looking at it. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S09_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S09_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up. Action: Golden dust drifts down onto the cat's pink nose; she goes cross-eyed looking at it. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S10.mp4",
+  "ilk_kare": "anakareler/S10.png",
+  "sure": 5.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up, tiny handheld. Action: The cat builds up to a sneeze, sneezes softly and a little puff of golden dust floats up; she looks astonished. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S11_p1.mp4",
+  "ilk_kare": "anakareler/S11.png",
+  "sure": 3.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up. Action: The baby kicks his legs and laughs, golden specks drifting past his face. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S11_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S11_p1.mp4",
+  "sure": 3.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up. Action: The baby kicks his legs and laughs, golden specks drifting past his face. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S12_p1.mp4",
+  "ilk_kare": "anakareler/S12.png",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, slow push-in to flower bed. Action: Behind the sunflowers something glows softly; the leaves rustle; baby and cat look at each other, then at the flowers. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S12_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S12_p1.mp4",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, slow push-in to flower bed. Action: Behind the sunflowers something glows softly; the leaves rustle; baby and cat look at each other, then at the flowers. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S13_p1.mp4",
+  "ilk_kare": "anakareler/S13.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: tracking behind the cat. Action: The cat tiptoes toward the sunflowers with exaggerated careful steps; a butterfly lifts off. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S13_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S13_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: tracking behind the cat. Action: The cat tiptoes toward the sunflowers with exaggerated careful steps; a butterfly lifts off. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S14_p1.mp4",
+  "ilk_kare": "anakareler/S14.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up through leaves. Action: The cat peeks between the leaves; a round snail with a shiny shell slowly looks back at her. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S14_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S14_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up through leaves. Action: The cat peeks between the leaves; a round snail with a shiny shell slowly looks back at her. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S15_p1.mp4",
+  "ilk_kare": "anakareler/S15.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: point of view, slow push-in. Action: The leaves part slowly; warm golden light grows gently and fills the frame softly. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S15_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S15_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: point of view, slow push-in. Action: The leaves part slowly; warm golden light grows gently and fills the frame softly. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S16_p1.mp4",
+  "ilk_kare": "anakareler/S16.png",
+  "sure": 4.0,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up, slow push-in. Action: The tiny star sits in a daisy, shyly peeks over a petal, opens its eyes and smiles a little. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S16_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S16_p1.mp4",
+  "sure": 4.0,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up, slow push-in. Action: The tiny star sits in a daisy, shyly peeks over a petal, opens its eyes and smiles a little. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S17_p1.mp4",
+  "ilk_kare": "anakareler/S17.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: two-shot profile. Action: The cat and star stare nose to point; the cat's fur puffs up in surprise and then settles; the star copies her and puffs up too. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S17_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S17_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: two-shot profile. Action: The cat and star stare nose to point; the cat's fur puffs up in surprise and then settles; the star copies her and puffs up too. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S18_p1.mp4",
+  "ilk_kare": "anakareler/S18.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: medium wide, slow tracking. Action: The star floats slowly beside the walking cat, back to the baby on the quilt. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S18_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S18_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: medium wide, slow tracking. Action: The star floats slowly beside the walking cat, back to the baby on the quilt. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S19_p1.mp4",
+  "ilk_kare": "anakareler/S19.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up two-shot. Action: The star hovers at arm's length above the quilt; the baby reaches with open fingers; warm light on his face. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S19_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S19_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up two-shot. Action: The star hovers at arm's length above the quilt; the baby reaches with open fingers; warm light on his face. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S20_p1.mp4",
+  "ilk_kare": "anakareler/S20.png",
+  "sure": 3.5,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up. Action: The star's light slowly becomes dimmer and its smile turns a little wistful; it looks up to the sky. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S20_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S20_p1.mp4",
+  "sure": 3.5,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: lush safe home garden in late afternoon, thick quilt on the grass in the shade, sunflowers, clay pots, daisies, golden light. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up. Action: The star's light slowly becomes dimmer and its smile turns a little wistful; it looks up to the sky. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S21_p1.mp4",
+  "ilk_kare": "anakareler/S21.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: wide, sky turning lavender. Action: Blue hour begins; baby, cat and the dim star together on the quilt with the adult's lap beside them. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S21_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S21_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: wide, sky turning lavender. Action: Blue hour begins; baby, cat and the dim star together on the quilt with the adult's lap beside them. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S22_p1.mp4",
+  "ilk_kare": "anakareler/S22.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium. Action: The cat thinks with a tilted head, then blows gently toward the star; only its tip moves. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S22_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S22_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium. Action: The cat thinks with a tilted head, then blows gently toward the star; only its tip moves. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S23_p1.mp4",
+  "ilk_kare": "anakareler/S23.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: medium. Action: The cat polishes the star with her fluffy tail like a duster; the star giggles but stays dim. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S23_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S23_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: medium. Action: The cat polishes the star with her fluffy tail like a duster; the star giggles but stays dim. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S24_p1.mp4",
+  "ilk_kare": "anakareler/S24.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, comic timing. Action: The cat puts a daisy on her head and poses proudly; the daisy slides over one eye. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S24_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S24_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, comic timing. Action: The cat puts a daisy on her head and poses proudly; the daisy slides over one eye. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S25_p1.mp4",
+  "ilk_kare": "anakareler/S25.png",
+  "sure": 3.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up. Action: The baby pauses, eyes wide, then bursts into a delighted laugh. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S25_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S25_p1.mp4",
+  "sure": 3.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up. Action: The baby pauses, eyes wide, then bursts into a delighted laugh. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S26_p1.mp4",
+  "ilk_kare": "anakareler/S26.png",
+  "sure": 3.5,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up. Action: As the baby laughs, the star's glow grows gradually brighter and warmer; the star looks at itself in wonder. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S26_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S26_p1.mp4",
+  "sure": 3.5,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up. Action: As the baby laughs, the star's glow grows gradually brighter and warmer; the star looks at itself in wonder. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S27_p1.mp4",
+  "ilk_kare": "anakareler/S27.png",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: medium group shot, slow arc. Action: Cat, baby and star look at each other; the cat understands and her face lights up. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S27_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S27_p1.mp4",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: medium group shot, slow arc. Action: Cat, baby and star look at each other; the cat understands and her face lights up. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S28_p1.mp4",
+  "ilk_kare": "anakareler/S28.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: montage-like medium. Action: The cat rolls onto her back, paws in the air, and peeks upside down. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S28_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S28_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: montage-like medium. Action: The cat rolls onto her back, paws in the air, and peeks upside down. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S29_p1.mp4",
+  "ilk_kare": "anakareler/S29.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: wide. Action: The baby laughs and kicks; the star's light grows slowly and lights the sunflowers and the quilt in gold. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S29_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S29_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: wide. Action: The baby laughs and kicks; the star's light grows slowly and lights the sunflowers and the quilt in gold. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S30_p1.mp4",
+  "ilk_kare": "anakareler/S30.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up two-shot. Action: The star floats down and rests lightly in the baby's open hand; he looks at it calmly. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S30_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S30_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up two-shot. Action: The star floats down and rests lightly in the baby's open hand; he looks at it calmly. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S31_p1.mp4",
+  "ilk_kare": "anakareler/S31.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up. Action: The star gently touches the cat's nose; the cat closes her eyes happily. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S31_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S31_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up. Action: The star gently touches the cat's nose; the cat closes her eyes happily. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S32_p1.mp4",
+  "ilk_kare": "anakareler/S32.png",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: low angle, slow crane up. Action: The star rises slowly with a soft trail of golden dust; baby and cat look up from the quilt. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S32_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S32_p1.mp4",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: low angle, slow crane up. Action: The star rises slowly with a soft trail of golden dust; baby and cat look up from the quilt. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S33_p1.mp4",
+  "ilk_kare": "anakareler/S33.png",
+  "sure": 4.0,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: wide sky, slow tilt up. Action: The star glides among other small stars that softly brighten to welcome it, and settles into the empty place. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S33_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S33_p1.mp4",
+  "sure": 4.0,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: wide sky, slow tilt up. Action: The star glides among other small stars that softly brighten to welcome it, and settles into the empty place. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S34_p1.mp4",
+  "ilk_kare": "anakareler/S34.png",
+  "sure": 3.5,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up in the sky. Action: The star turns to the camera, smiles warmly and slowly closes and opens one eye. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S34_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S34_p1.mp4",
+  "sure": 3.5,
+  "seed": 50503,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: same home garden at blue hour, lavender and teal sky, warm porch light, quilt on the grass, sunflowers as silhouettes. STAR, a palm-sized rounded five-pointed star, soft warm golden glow, two tiny dot eyes and a small smile, gentle slow pulsing light. Camera: close-up in the sky. Action: The star turns to the camera, smiles warmly and slowly closes and opens one eye. Motion rules: YILDIZ floats slowly, light changes gradually over at least one second, never flashes. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S35_p1.mp4",
+  "ilk_kare": "anakareler/S35.png",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, slow push-in. Action: The baby in an adult's arms, face out of frame, in front of the closed window; the cat sits on the floor beside them looking at the sky. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S35_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S35_p1.mp4",
+  "sure": 4.0,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, slow push-in. Action: The baby in an adult's arms, face out of frame, in front of the closed window; the cat sits on the floor beside them looking at the sky. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S36_p1.mp4",
+  "ilk_kare": "anakareler/S36.png",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up. Action: The baby yawns, eyelids heavy, one last little smile; a soft golden light touches his cheek. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S36_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S36_p1.mp4",
+  "sure": 3.5,
+  "seed": 50501,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. EKIN, a 5-month-old baby boy, short tousled golden-blond hair, round hazel-brown eyes, chubby rosy cheeks, tiny button nose, joyful open smile, cream waffle-knit romper with two brown buttons and a small brown teddy bear patch on the chest. Camera: close-up. Action: The baby yawns, eyelids heavy, one last little smile; a soft golden light touches his cheek. Motion rules: EKIN lies on tummy lifting head, lies on back kicking, reaches, grasps, giggles, babbles, sits only when supported by an adult; never stands, crawls fast, walks or speaks words. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S37_p1.mp4",
+  "ilk_kare": "anakareler/S37.png",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, calm. Action: The cat curls up on her round bed and wraps her fluffy tail around herself. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S37_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S37_p1.mp4",
+  "sure": 3.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: medium, calm. Action: The cat curls up on her round bed and wraps her fluffy tail around herself. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S38_p1.mp4",
+  "ilk_kare": "anakareler/S38.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up on the floor beside the cat bed. Action: A tiny silver-blue glow appears on the rug; the cat opens one eye. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S38_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S38_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up on the floor beside the cat bed. Action: A tiny silver-blue glow appears on the rug; the cat opens one eye. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S39_p1.mp4",
+  "ilk_kare": "anakareler/S39.png",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up, slow push-in. Action: The cat gently uncovers a tiny crescent-moon-shaped key that glows softly blue. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S39_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S39_p1.mp4",
+  "sure": 3.5,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: close-up, slow push-in. Action: The cat gently uncovers a tiny crescent-moon-shaped key that glows softly blue. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S40_p1.mp4",
+  "ilk_kare": "anakareler/S40.png",
+  "sure": 4.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: slow pull-out through the closed window to the starry sky. Action: The cat looks at the key, then at the moon; the camera drifts back to the calm starry sky, leaving empty space for the title. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ },
+ {
+  "cikti": "klipler/S40_p2.mp4",
+  "ilk_kare": "son_kare:klipler/S40_p1.mp4",
+  "sure": 4.0,
+  "seed": 50502,
+  "prompt": "stylized cinematic 3D animated family film, soft rounded shapes, large expressive eyes, subsurface skin, detailed fur, warm global illumination, shallow depth of field, clearly a cartoon character and not a photograph. Setting: baby nursery at night, closed window with a starry sky, warm night lamp, cream curtains, wooden shelf with the teddy bear. PEKMEZ, a very fluffy long-haired tricolor cat, brown, black and white fur, white blaze between the eyes, white muzzle, chest and paws, warm brown patch beside the blaze kept exactly as in the reference image, green-gold eyes, pink nose, huge fluffy dark brown tail. Camera: slow pull-out through the closed window to the starry sky. Action: The cat looks at the key, then at the moon; the camera drifts back to the calm starry sky, leaving empty space for the title. Motion rules: PEKMEZ moves like a real cat, expressive face, does not speak, never touches the baby's face. Keep every character identical to the reference image.",
+  "negatif": "photorealistic human, live action, different face, different hair color, changed fur pattern, extra limbs, extra fingers, standing baby, walking baby, talking baby, text, watermark, logo, flicker, strobe, scary, dark horror, distorted face"
+ }
+]

@@ -1,0 +1,5 @@
+.env
+*.key
+bolumler/*/cikti/
+bolumler/*/klipler/
+__pycache__/
