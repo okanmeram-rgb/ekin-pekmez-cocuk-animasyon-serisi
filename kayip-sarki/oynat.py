@@ -12,7 +12,7 @@ for j in json.load(open(sys.argv[1])):
     if os.path.exists(j['ad']): continue
     g,y,k=j.get('g',832),j.get('y',480),j.get('kare',49); t=time.time(); im=ImageOps.fit(Image.open(j['resim']).convert('RGB'),(g,y),Image.LANCZOS)
     x=torch.from_numpy(np.array(im)).permute(2,0,1)[None,:,None].to(torch.bfloat16)/127.5-1; z0=(vae.encode(x).latent_dist.mode().float()-mu)/sd
-    G=torch.Generator().manual_seed(j.get('tohum',1)); L=(k-1)//4+1; z=torch.randn(1,z0.shape[1],L,y//16,g//16,generator=G); S=[1000,757,522][:j.get('adim',3)]; mask=torch.ones(1,1,L,y//16,g//16); mask[:,:,0]=0; e=M[j['istem']].to(torch.bfloat16)
+    G=torch.Generator().manual_seed(j.get('tohum',1)); L=(k-1)//4+1; z=torch.randn(1,z0.shape[1],L,y//16,g//16,generator=G); S=[1000,757,522] if j.get('adim',3)==3 else [1000,640]; mask=torch.ones(1,1,L,y//16,g//16); mask[:,:,0]=0; e=M[j['istem']].to(torch.bfloat16)
     for i,s in enumerate(S):  # DMD: x0 tahmini + yeniden gürültüleme
         z=(1-mask)*z0+mask*z; ts=(mask[0,0][:,::2,::2]*s).flatten()[None]; v=tr(hidden_states=z.to(torch.bfloat16),timestep=ts,encoder_hidden_states=e,return_dict=False)[0].float(); a=s/1000; x0=z-a*v
         if i+1<len(S): b=S[i+1]/1000; z=(1-b)*x0+b*torch.randn(z.shape,generator=G)
