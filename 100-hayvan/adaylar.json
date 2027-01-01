@@ -1,0 +1,3280 @@
+[
+{
+"h": [
+"ciftlik",
+"İnek",
+"Bos taurus",
+"cow",
+"i364182468"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1971643.wav?1779511133",
+"lis": "cc-by",
+"kim": "(c) Ashwin A, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/364182468",
+"tur": "Bos taurus",
+"dosya": "ses_ham/inek_0.wav"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Koyun",
+"Ovis aries",
+"ewe",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2130806.mp3?1787484944",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/393758107",
+"tur": "Ovis aries aries",
+"dosya": "ses_ham/koyun_0.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1608873.m4a?1755565203",
+"lis": "cc-by",
+"kim": "(c) Redes campesinas “La yunta\", some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/307407591",
+"tur": "Ovis aries",
+"dosya": "ses_ham/koyun_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2074648.m4a?1784205738",
+"lis": "cc-by",
+"kim": "(c) stinglessbee, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/381959122",
+"tur": "Ovis aries",
+"dosya": "ses_ham/koyun_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2157587.m4a?1789315106",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/399915832",
+"tur": "Ovis aries",
+"dosya": "ses_ham/koyun_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/756343.m4a?1688163327",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/170349100",
+"tur": "Ovis aries",
+"dosya": "ses_ham/koyun_4.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/756345.m4a?1688163582",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/170349678",
+"tur": "Ovis aries",
+"dosya": "ses_ham/koyun_5.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2107929.wav?1786061369",
+"lis": "cc-by",
+"kim": "(c) krickard0505, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/388901197",
+"tur": "Ovis aries",
+"dosya": "ses_ham/koyun_6.wav"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Keçi",
+"Capra hircus",
+"goat",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1584318.m4a?1753658098",
+"lis": "cc-by",
+"kim": "(c) Valentin Moser, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/301677594",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/700267.m4a?1684274226",
+"lis": "cc-by",
+"kim": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/162042912",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/796641.m4a?1692557018",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/179389985",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1545840.m4a?1751140662",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/293491360",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/504771.mp3?1658496308",
+"lis": "cc-by",
+"kim": "(c) Tim, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/127360929",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_4.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1079333.m4a?1717610978",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/220725628",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_5.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2164583.wav?1789842041",
+"lis": "cc-by",
+"kim": "(c) nasua, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/401606786",
+"tur": "Capra hircus",
+"dosya": "ses_ham/keci_6.wav"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"At",
+"Equus caballus",
+"horse",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1936740.wav?1778293619",
+"lis": "cc-by",
+"kim": "(c) Tristan Jobin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/359710238",
+"tur": "Equus caballus",
+"dosya": "ses_ham/at_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/162438.wav?1612582008",
+"lis": "cc-by",
+"kim": "(c) Jennifer Rycenga, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/69121529",
+"tur": "Equus caballus",
+"dosya": "ses_ham/at_1.wav"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Eşek",
+"Equus asinus",
+"donkey",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1645819.m4a?1758641823",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/316066051",
+"tur": "Equus asinus",
+"dosya": "ses_ham/esek_0.m4a"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Domuz",
+"Sus domesticus",
+"pig",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1181844.wav?1724274664",
+"lis": "cc-by",
+"kim": "(c) Bryce, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/237173051",
+"tur": "Sus scrofa domesticus",
+"dosya": "ses_ham/domuz_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1181843.wav?1724274659",
+"lis": "cc-by",
+"kim": "(c) Bryce, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/237173037",
+"tur": "Sus scrofa domesticus",
+"dosya": "ses_ham/domuz_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1181842.wav?1724274655",
+"lis": "cc-by",
+"kim": "(c) Bryce, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/237173030",
+"tur": "Sus scrofa domesticus",
+"dosya": "ses_ham/domuz_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1181841.wav?1724274651",
+"lis": "cc-by",
+"kim": "(c) Bryce, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/237173000",
+"tur": "Sus scrofa domesticus",
+"dosya": "ses_ham/domuz_3.wav"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Horoz",
+"Gallus gallus",
+"rooster",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1308345.mp3?1739741161",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/261891862",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/horoz_0.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2148494.m4a?1788694569",
+"lis": "cc-by",
+"kim": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/397734525",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/horoz_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/839109.mp3?1698667990",
+"lis": "cc-by",
+"kim": "(c) lucky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/189458479",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/horoz_2.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/62146.m4a?1584456234",
+"lis": "cc-by",
+"kim": "(c) srsvivos, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/40129075",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/horoz_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1312292.wav?1740149321",
+"lis": "cc-by",
+"kim": "(c) Ashwin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/262545365",
+"tur": "Gallus sonneratii",
+"dosya": "ses_ham/horoz_4.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1312177.wav?1740143370",
+"lis": "cc-by",
+"kim": "(c) Ashwin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/262525147",
+"tur": "Gallus sonneratii",
+"dosya": "ses_ham/horoz_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/502042.m4a?1658143686",
+"lis": "cc-by",
+"kim": "(c) River Ahlquist, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/126794581",
+"tur": "Gallus varius",
+"dosya": "ses_ham/horoz_6.m4a"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Tavuk",
+"Gallus gallus",
+"chicken",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1308345.mp3?1739741161",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/261891862",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/tavuk_0.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2148494.m4a?1788694569",
+"lis": "cc-by",
+"kim": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/397734525",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/tavuk_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/839109.mp3?1698667990",
+"lis": "cc-by",
+"kim": "(c) lucky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/189458479",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/tavuk_2.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/62146.m4a?1584456234",
+"lis": "cc-by",
+"kim": "(c) srsvivos, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/40129075",
+"tur": "Gallus gallus domesticus",
+"dosya": "ses_ham/tavuk_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1312292.wav?1740149321",
+"lis": "cc-by",
+"kim": "(c) Ashwin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/262545365",
+"tur": "Gallus sonneratii",
+"dosya": "ses_ham/tavuk_4.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1312177.wav?1740143370",
+"lis": "cc-by",
+"kim": "(c) Ashwin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/262525147",
+"tur": "Gallus sonneratii",
+"dosya": "ses_ham/tavuk_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/502042.m4a?1658143686",
+"lis": "cc-by",
+"kim": "(c) River Ahlquist, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/126794581",
+"tur": "Gallus varius",
+"dosya": "ses_ham/tavuk_6.m4a"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Civciv",
+"Gallus gallus",
+"baby-chick",
+"z6655837"
+],
+"c": [
+{
+"url": "https://zenodo.org/api/records/6655837/files/chickcall_dataset.zip/content",
+"ad": "chickcall_dataset.zip",
+"boy": 287851771,
+"lis": "cc-by-4.0",
+"kim": "Changhong Wang",
+"kay": "zenodo.org/records/6655837"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Ördek",
+"Anas platyrhynchos",
+"duck:beyaz",
+"i143790162"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/570476.mp3?1670329089",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/143790162",
+"tur": "Anas platyrhynchos domesticus",
+"dosya": "ses_ham/ordek_0.mp3"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Kaz",
+"Anser anser",
+"goose:gri",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/582310.wav?1673128864",
+"lis": "cc-by",
+"kim": "(c) Laura Clark, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/146071740",
+"tur": "Anser caerulescens",
+"dosya": "ses_ham/kaz_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1641741.m4a?1758304094",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/315056547",
+"tur": "Anser",
+"dosya": "ses_ham/kaz_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1641742.m4a?1758304096",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/315056547",
+"tur": "Anser",
+"dosya": "ses_ham/kaz_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1641744.m4a?1758304097",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/315056547",
+"tur": "Anser",
+"dosya": "ses_ham/kaz_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1748123.wav?1769109786",
+"lis": "cc-by",
+"kim": "(c) Mateusz Bronikowski, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/335741916",
+"tur": "Anser anser",
+"dosya": "ses_ham/kaz_4.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1751188.mp3?1769466789",
+"lis": "cc-by",
+"kim": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/336285728",
+"tur": "Anser anser",
+"dosya": "ses_ham/kaz_5.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1772442.wav?1771547175",
+"lis": "cc-by",
+"kim": "(c) Eric Knight, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/339362461",
+"tur": "Anser albifrons",
+"dosya": "ses_ham/kaz_6.wav"
+}
+]
+},
+{
+"h": [
+"ciftlik",
+"Hindi",
+"Meleagris gallopavo",
+"turkey",
+"i268833566"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1363260.mp3?1743897690",
+"lis": "cc-by",
+"kim": "(c) William J. Deml, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/268833566",
+"tur": "Meleagris gallopavo",
+"dosya": "ses_ham/hindi_0.mp3"
+}
+]
+},
+{
+"h": [
+"orman",
+"Ayı",
+"Ursus arctos",
+"bear",
+""
+],
+"c": []
+},
+{
+"h": [
+"orman",
+"Kurt",
+"Canis lupus",
+"wolf",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/156614.mp3?1609617760",
+"lis": "cc-by",
+"kim": "(c) Christoph Moning, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/67472595",
+"tur": "Canis lupus",
+"dosya": "ses_ham/kurt_0.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2084072.wav?1784788992",
+"lis": "cc-by",
+"kim": "(c) Matteo Bellucci, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/384171548",
+"tur": "Canis lupus italicus",
+"dosya": "ses_ham/kurt_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/801046.mp3?1693152448",
+"lis": "cc-by",
+"kim": "(c) Michael Bakker Paiva, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/180461702",
+"tur": "Canis lupus",
+"dosya": "ses_ham/kurt_2.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/825191.wav?1696477453",
+"lis": "cc-by",
+"kim": "(c) Mathew Zappa, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/186240724",
+"tur": "Canis lupus",
+"dosya": "ses_ham/kurt_3.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/818495.mp3?1695573035",
+"lis": "cc-by",
+"kim": "(c) Gabriele Pradelli, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/184719546",
+"tur": "Canis lupus italicus",
+"dosya": "ses_ham/kurt_4.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/297588.wav?1630066978",
+"lis": "cc-by",
+"kim": "(c) Ramnarayan K, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/92663106",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kurt_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/541263.wav?1664140326",
+"lis": "cc-by",
+"kim": "(c) Konshau Duman, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/136490057",
+"tur": "Canis lupus",
+"dosya": "ses_ham/kurt_6.wav"
+}
+]
+},
+{
+"h": [
+"orman",
+"Tilki",
+"Vulpes vulpes",
+"fox",
+"i374451863"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2037695.wav?1782171350",
+"lis": "cc-by",
+"kim": "(c) Tommy Andriollo, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/374451863",
+"tur": "Vulpes vulpes",
+"dosya": "ses_ham/tilki_0.wav"
+}
+]
+},
+{
+"h": [
+"orman",
+"Geyik",
+"Cervus elaphus",
+"deer",
+"i138361274"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/548017.mp3?1665473242",
+"lis": "cc-by",
+"kim": "(c) andrew_skotnicki, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/138361274",
+"tur": "Cervus elaphus",
+"dosya": "ses_ham/geyik_0.mp3"
+}
+]
+},
+{
+"h": [
+"orman",
+"Sincap",
+"Sciurus vulgaris",
+"chipmunk:kizil",
+"i313495387"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1634465.mp3?1757744679",
+"lis": "cc-by",
+"kim": "(c) Alejandro Rodríguez Zapata, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/313495387",
+"tur": "Sciurus vulgaris",
+"dosya": "ses_ham/sincap_0.mp3"
+}
+]
+},
+{
+"h": [
+"orman",
+"Rakun",
+"Procyon lotor",
+"raccoon",
+"i43169951"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/74306.wav?1587761314",
+"lis": "cc-by",
+"kim": "(c) Thomas Koffel, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/43169951",
+"tur": "Procyon lotor",
+"dosya": "ses_ham/rakun_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/74307.wav?1587761320",
+"lis": "cc-by",
+"kim": "(c) Thomas Koffel, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/43169951",
+"tur": "Procyon lotor",
+"dosya": "ses_ham/rakun_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/89022.wav?1589588216",
+"lis": "cc-by",
+"kim": "(c) Thomas Koffel, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/43169951",
+"tur": "Procyon lotor",
+"dosya": "ses_ham/rakun_2.wav"
+}
+]
+},
+{
+"h": [
+"orman",
+"Yaban domuzu",
+"Sus scrofa",
+"boar",
+"i421194802"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2267211.wav?1797867777",
+"lis": "cc-by",
+"kim": "(c) Yves Bas, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/421194802",
+"tur": "Sus scrofa",
+"dosya": "ses_ham/yaban_domuzu_0.wav"
+}
+]
+},
+{
+"h": [
+"orman",
+"Vaşak",
+"Lynx lynx",
+"leopard:vasak",
+"i70611896"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/169086.mp3?1614960416",
+"lis": "cc-by",
+"kim": "(c) Christoph Moning, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/70611896",
+"tur": "Lynx lynx",
+"dosya": "ses_ham/vasak_0.mp3"
+}
+]
+},
+{
+"h": [
+"orman",
+"Oklu kirpi",
+"Erethizon dorsatum",
+"hedgehog:oklu",
+"i10674531"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/19394.m4a?1648661021",
+"lis": "cc-by",
+"kim": "(c) Alysa Joaquin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/10674531",
+"tur": "Erethizon dorsatum",
+"dosya": "ses_ham/oklu_kirpi_0.m4a"
+}
+]
+},
+{
+"h": [
+"orman",
+"Ağaçkakan",
+"Picoides",
+"bird:agackakan",
+"i109054490"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/375171.wav?1647792959",
+"lis": "cc-by",
+"kim": "(c) Markus Krieger, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/109054490",
+"tur": "Dendrocopos major",
+"dosya": "ses_ham/agackakan_0.wav"
+}
+]
+},
+{
+"h": [
+"orman",
+"Guguk kuşu",
+"Cuculus canorus",
+"bird:guguk",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1047649.m4a?1716142295",
+"lis": "cc-by",
+"kim": "(c) Ollie Davis, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/216854214",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/240662.wav?1622482559",
+"lis": "cc-by",
+"kim": "(c) rowan_m, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/81058966",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1905711.m4a?1777320952",
+"lis": "cc-by",
+"kim": "(c) olmagon, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/355639292",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/397542.m4a?1650296266",
+"lis": "cc-by",
+"kim": "(c) Thomas Dreux, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/111933513",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/961201.m4a?1712738442",
+"lis": "cc-by",
+"kim": "(c) gerardbertrand, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/206392345",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_4.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1921226.m4a?1777749259",
+"lis": "cc-by",
+"kim": "(c) Ollie Davis, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/357626293",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_5.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1865254.mp3?1776449963",
+"lis": "cc-by",
+"kim": "(c) Marcel Kronister, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/350582813",
+"tur": "Cuculus canorus",
+"dosya": "ses_ham/guguk_kusu_6.mp3"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Köpek",
+"Canis familiaris",
+"dog",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/297588.wav?1630066978",
+"lis": "cc-by",
+"kim": "(c) Ramnarayan K, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/92663106",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/842562.m4a?1699322790",
+"lis": "cc-by",
+"kim": "(c) Roman A. Lagazyuk (Роман А. Лагазюк), some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/190267237",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/436107.m4a?1652413708",
+"lis": "cc-by",
+"kim": "(c) Liam Steele, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/116788582",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1968685.m4a?1779409707",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/363817237",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1234443.wav?1729467811",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/248369496",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_4.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/270795.m4a?1625773487",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/86198175",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_5.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/539511.m4a?1663843066",
+"lis": "cc-by",
+"kim": "(c) Bill Levine, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/136020759",
+"tur": "Canis familiaris",
+"dosya": "ses_ham/kopek_6.m4a"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Kedi",
+"Felis catus",
+"cat",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1370568.wav?1744390672",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/269815322",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/524255.wav?1661091470",
+"lis": "cc-by",
+"kim": "(c) lucky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/131732792",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/524256.wav?1661091562",
+"lis": "cc-by",
+"kim": "(c) lucky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/131732792",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1805243.mp3?1773485788",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/342887103",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_3.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1805245.mp3?1773485789",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/342887103",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_4.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1805244.mp3?1773485789",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/342887103",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_5.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1805246.mp3?1773485790",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/342887103",
+"tur": "Felis catus",
+"dosya": "ses_ham/kedi_6.mp3"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Serçe",
+"Passer domesticus",
+"bird:serce",
+"i294598634"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1551526.wav?1751467852",
+"lis": "cc-by",
+"kim": "(c) Sam Eh, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/294598634",
+"tur": "Passer domesticus",
+"dosya": "ses_ham/serce_0.wav"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Karga",
+"Corvus",
+"bird:karga",
+"i407135551"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2191091.wav?1791591154",
+"lis": "cc-by",
+"kim": "(c) bluefeathers, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/407135551",
+"tur": "Corvus brachyrhynchos",
+"dosya": "ses_ham/karga_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2191092.wav?1791591162",
+"lis": "cc-by",
+"kim": "(c) bluefeathers, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/407135551",
+"tur": "Corvus brachyrhynchos",
+"dosya": "ses_ham/karga_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2191093.wav?1791591167",
+"lis": "cc-by",
+"kim": "(c) bluefeathers, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/407135551",
+"tur": "Corvus brachyrhynchos",
+"dosya": "ses_ham/karga_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2191095.wav?1791591174",
+"lis": "cc-by",
+"kim": "(c) bluefeathers, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/407135551",
+"tur": "Corvus brachyrhynchos",
+"dosya": "ses_ham/karga_3.wav"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Saksağan",
+"Pica pica",
+"bird:saksagan",
+"i112972294"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/405731.mp3?1650985086",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/112972294",
+"tur": "Pica pica",
+"dosya": "ses_ham/saksagan_0.mp3"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Sığırcık",
+"Sturnus vulgaris",
+"bird:sigircik",
+"i269169812"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1364959.wav?1744010045",
+"lis": "cc-by",
+"kim": "(c) Andrew Skotnicki, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/269169812",
+"tur": "Sturnus vulgaris",
+"dosya": "ses_ham/sigircik_0.wav"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Mavi alakarga",
+"Cyanocitta cristata",
+"bird:alakarga",
+"i403279990"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2172040.m4a?1790346921",
+"lis": "cc-by",
+"kim": "(c) Jennifer Rycenga, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/403279990",
+"tur": "Cyanocitta cristata",
+"dosya": "ses_ham/mavi_alakarga_0.m4a"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Sinek kuşu",
+"Trochilidae",
+"bird:sinekkusu",
+"i268016114"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1357472.wav?1743519791",
+"lis": "cc-by",
+"kim": "(c) Isabella Hackett, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/268016114",
+"tur": "Calypte anna",
+"dosya": "ses_ham/sinek_kusu_0.wav"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Bal arısı",
+"Apis mellifera",
+"honeybee",
+"i199373584"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/897921.m4a?1708016131",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/199373584",
+"tur": "Apis mellifera",
+"dosya": "ses_ham/bal_arisi_0.m4a"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Çekirge",
+"Orthoptera",
+"cricket",
+"i232314606"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1146210.wav?1722189702",
+"lis": "cc-by",
+"kim": "(c) Kieran Roy Powell, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/232314606",
+"tur": "Chorthippus brunneus",
+"dosya": "ses_ham/cekirge_0.wav"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Güvercin",
+"Columba livia",
+"bird:guvercin",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/928549.m4a?1710436888",
+"lis": "cc-by",
+"kim": "(c) E. A., some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/202422434",
+"tur": "Columba livia domestica",
+"dosya": "ses_ham/guvercin_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1743427.mp3?1768676750",
+"lis": "cc-by",
+"kim": "(c) Guy Babineau, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/335101185",
+"tur": "Columba livia domestica",
+"dosya": "ses_ham/guvercin_1.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/710871.wav?1684950690",
+"lis": "cc-by",
+"kim": "(c) Sean Frey, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/163522654",
+"tur": "Columba livia",
+"dosya": "ses_ham/guvercin_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/135703.wav?1599875255",
+"lis": "cc-by",
+"kim": "(c) Richard Littauer, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/59278950",
+"tur": "Columba livia domestica",
+"dosya": "ses_ham/guvercin_3.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1277964.mpga?1735814717",
+"lis": "cc-by",
+"kim": "(c) Ashwin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/257111833",
+"tur": "Columba livia",
+"dosya": "ses_ham/guvercin_4.mpga"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2259563.mp3?1797139009",
+"lis": "cc-by",
+"kim": "(c) Connor Haindfield, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/419966574",
+"tur": "Columba livia domestica",
+"dosya": "ses_ham/guvercin_5.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1732666.wav?1767557555",
+"lis": "cc-by",
+"kim": "(c) Andrew Skotnicki, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/333559681",
+"tur": "Columba livia domestica",
+"dosya": "ses_ham/guvercin_6.wav"
+}
+]
+},
+{
+"h": [
+"bahce",
+"Fare",
+"Mus musculus",
+"mouse",
+""
+],
+"c": []
+},
+{
+"h": [
+"gol",
+"Kurbağa",
+"Pelophylax",
+"frog",
+"i165352099"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/724102.wav?1685816596",
+"lis": "cc-by",
+"kim": "(c) Дмитрий Дунин, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/165352099",
+"tur": "Pelophylax ridibundus",
+"dosya": "ses_ham/kurbaga_0.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Kara kurbağası",
+"Bufonidae",
+"frog:kara",
+"i153947064"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/635942.m4a?1680967404",
+"lis": "cc-by",
+"kim": "(c) Leonardo Rapisarda, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/153947064",
+"tur": "Bufo bufo",
+"dosya": "ses_ham/kara_kurbagasi_0.m4a"
+}
+]
+},
+{
+"h": [
+"gol",
+"Yeşilbaş ördek",
+"Anas platyrhynchos",
+"duck",
+"i185026410"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/819625.wav?1695747108",
+"lis": "cc-by",
+"kim": "(c) Pavel Borodin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/185026410",
+"tur": "Anas platyrhynchos",
+"dosya": "ses_ham/yesilbas_ordek_0.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Turna",
+"Grus",
+"flamingo:turna",
+"i391288481"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2119310.wav?1786759184",
+"lis": "cc-by",
+"kim": "(c) Sean Frey, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/391288481",
+"tur": "Antigone canadensis",
+"dosya": "ses_ham/turna_0.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Leylek",
+"Ciconia ciconia",
+"flamingo:leylek",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2031027.m4a?1781888726",
+"lis": "cc-by",
+"kim": "(c) Samuel Ramón Álvarez, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/373285719",
+"tur": "Ciconia ciconia ciconia",
+"dosya": "ses_ham/leylek_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1201133.wav?1726359232",
+"lis": "cc-by",
+"kim": "(c) Naelin, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/241768332",
+"tur": "Ciconia maguari",
+"dosya": "ses_ham/leylek_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/250784.wav?1623440382",
+"lis": "cc-by",
+"kim": "(c) Sy Ys, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/82585782",
+"tur": "Ciconia ciconia",
+"dosya": "ses_ham/leylek_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/362896.wav?1645990103",
+"lis": "cc-by",
+"kim": "(c) Yves Bas, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/107577758",
+"tur": "Ciconia ciconia",
+"dosya": "ses_ham/leylek_3.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1397146.mp3?1745590712",
+"lis": "cc-by",
+"kim": "(c) Christoph Moning, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/273111627",
+"tur": "Ciconia ciconia ciconia",
+"dosya": "ses_ham/leylek_4.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1362296.wav?1743852359",
+"lis": "cc-by",
+"kim": "(c) Jono, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/268703661",
+"tur": "Ciconia ciconia",
+"dosya": "ses_ham/leylek_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1252133.wav?1731795612",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/251940941",
+"tur": "Ciconia ciconia",
+"dosya": "ses_ham/leylek_6.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Yalıçapkını",
+"Alcedinidae",
+"bird:yalicapkini",
+"i64785851"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/148439.mp3?1605267332",
+"lis": "cc-by",
+"kim": "(c) Jeremy Barker, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/64785851",
+"tur": "Alcedo atthis",
+"dosya": "ses_ham/yalicapkini_0.mp3"
+}
+]
+},
+{
+"h": [
+"gol",
+"Flamingo",
+"Phoenicopterus",
+"flamingo",
+"i397710350"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2148389.wav?1788688455",
+"lis": "cc-by",
+"kim": "(c) Konshau Duman, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/397710350",
+"tur": "Phoenicopterus ruber",
+"dosya": "ses_ham/flamingo_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2148390.wav?1788688496",
+"lis": "cc-by",
+"kim": "(c) Konshau Duman, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/397710350",
+"tur": "Phoenicopterus ruber",
+"dosya": "ses_ham/flamingo_1.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Kunduz",
+"Castor",
+"beaver",
+"i102896015"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/336772.wav?1639263806",
+"lis": "cc-by",
+"kim": "(c) Richard Littauer, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/102896015",
+"tur": "Castor canadensis",
+"dosya": "ses_ham/kunduz_0.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Su samuru",
+"Lutrinae",
+"otter",
+"i334674995"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1740890.wav?1768356312",
+"lis": "cc-by",
+"kim": "(c) Konshau Duman, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/334674995",
+"tur": "Lontra canadensis",
+"dosya": "ses_ham/su_samuru_0.wav"
+}
+]
+},
+{
+"h": [
+"gol",
+"Manda",
+"Bubalus bubalis",
+"water-buffalo",
+"i249871642"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1241617.mpga?1730375280",
+"lis": "cc-by",
+"kim": "(c) Ashwin A, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/249871642",
+"tur": "Bubalus bubalis",
+"dosya": "ses_ham/manda_0.mpga"
+}
+]
+},
+{
+"h": [
+"gol",
+"Su aygırı",
+"Hippopotamus amphibius",
+"hippopotamus",
+"i47189274"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/96727.mp3?1590508788",
+"lis": "cc-by",
+"kim": "(c) Tuoichen, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/47189274",
+"tur": "Hippopotamus amphibius",
+"dosya": "ses_ham/su_aygiri_0.mp3"
+}
+]
+},
+{
+"h": [
+"gol",
+"Kuğu",
+"Cygnus",
+"swan",
+"n1329989"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1292572.m4a?1737838252",
+"lis": "cc-by",
+"kim": "(c) Richard Littauer, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/259569887",
+"tur": "Cygnus atratus",
+"dosya": "ses_ham/kugu_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1292584.m4a?1737840008",
+"lis": "cc-by",
+"kim": "(c) Richard Littauer, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/259569887",
+"tur": "Cygnus atratus",
+"dosya": "ses_ham/kugu_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/837232.wav?1698334102",
+"lis": "cc-by",
+"kim": "(c) Sean Frey, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/188951702",
+"tur": "Cygnus buccinator",
+"dosya": "ses_ham/kugu_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1438143.mp3?1746302046",
+"lis": "cc-by",
+"kim": "(c) Andrejus Gaidamavičius, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/278167069",
+"tur": "Cygnus cygnus",
+"dosya": "ses_ham/kugu_3.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1272307.m4a?1735078508",
+"lis": "cc-by",
+"kim": "(c) Mason Holum, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/256058065",
+"tur": "Cygnus buccinator",
+"dosya": "ses_ham/kugu_4.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2196860.wav?1792020615",
+"lis": "cc-by",
+"kim": "(c) Sean Frey, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/408380392",
+"tur": "Cygnus buccinator",
+"dosya": "ses_ham/kugu_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1101131.m4a?1718830101",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/223840993",
+"tur": "Cygnus olor",
+"dosya": "ses_ham/kugu_6.m4a"
+}
+]
+},
+{
+"h": [
+"gol",
+"Timsah",
+"Crocodylia",
+"crocodile",
+""
+],
+"c": []
+},
+{
+"h": [
+"savana",
+"Aslan",
+"Panthera leo",
+"lion",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1740779.wav?1768346830",
+"lis": "cc-by",
+"kim": "(c) abotto, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/334660060",
+"tur": "Panthera leo",
+"dosya": "ses_ham/aslan_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1480371.wav?1748053096",
+"lis": "cc-by",
+"kim": "(c) Ashwin A, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/283524617",
+"tur": "Panthera leo",
+"dosya": "ses_ham/aslan_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1590301.mp3?1754123158",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/303066452",
+"tur": "Panthera leo melanochaita",
+"dosya": "ses_ham/aslan_2.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1590302.mp3?1754123161",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/303066452",
+"tur": "Panthera leo melanochaita",
+"dosya": "ses_ham/aslan_3.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/327850.m4a?1636586714",
+"lis": "cc-by",
+"kim": "(c) Christiaan Viljoen, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/100806491",
+"tur": "Panthera leo melanochaita",
+"dosya": "ses_ham/aslan_4.m4a"
+}
+]
+},
+{
+"h": [
+"savana",
+"Fil",
+"Loxodonta",
+"elephant",
+"f17070701"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/31563719",
+"ad": "pone.0260284.s005.wav",
+"boy": 422328,
+"lis": "CC BY 4.0",
+"kim": "Evelyn Fuchs",
+"kay": "figshare 17070701",
+"dosya": "ses_ham/fil_0.wav"
+}
+]
+},
+{
+"h": [
+"savana",
+"Zürafa",
+"Giraffa",
+"giraffe",
+"f5771502"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/10176825",
+"ad": "13104_2017_3103_MOESM1_ESM.wav",
+"boy": 238994,
+"lis": "CC BY + CC0",
+"kim": "Elena Volodina",
+"kay": "figshare 5771502",
+"dosya": "ses_ham/zurafa_0.wav"
+}
+]
+},
+{
+"h": [
+"savana",
+"Zebra",
+"Equus quagga",
+"zebra",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1547380.m4a?1751223470",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/293825875",
+"tur": "Equus quagga",
+"dosya": "ses_ham/zebra_0.m4a"
+}
+]
+},
+{
+"h": [
+"savana",
+"Sırtlan",
+"Crocuta crocuta",
+"leopard:sirtlan",
+"i414855903"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2229970.m4a?1794734644",
+"lis": "cc-by",
+"kim": "(c) i_c_riddell, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/414855903",
+"tur": "Crocuta crocuta",
+"dosya": "ses_ham/sirtlan_0.m4a"
+}
+]
+},
+{
+"h": [
+"savana",
+"Antilop",
+"Aepyceros melampus",
+"deer:antilop",
+"i391056098"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2118158.wav?1786691627",
+"lis": "cc-by",
+"kim": "(c) Jono, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/391056098",
+"tur": "Connochaetes taurinus mearnsi",
+"dosya": "ses_ham/antilop_0.wav"
+}
+]
+},
+{
+"h": [
+"savana",
+"Babun",
+"Papio",
+"monkey:babun",
+"i337826872"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1761453.m4a?1770570579",
+"lis": "cc-by",
+"kim": "(c) Valentin Moser, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/337826872",
+"tur": "Papio anubis",
+"dosya": "ses_ham/babun_0.m4a"
+}
+]
+},
+{
+"h": [
+"savana",
+"Çita",
+"Acinonyx jubatus",
+"leopard:cita",
+"f3915636"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/6129615",
+"ad": "S1 Audio.WAV",
+"boy": 531058,
+"lis": "CC BY 4.0",
+"kim": "Darya S. Smirnova",
+"kay": "figshare 3915636",
+"dosya": "ses_ham/cita_0.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/6129624",
+"ad": "S1 Table.XLS",
+"boy": 58368,
+"lis": "CC BY 4.0",
+"kim": "Darya S. Smirnova",
+"kay": "figshare 3915636"
+},
+{
+"url": "https://ndownloader.figshare.com/files/6129672",
+"ad": "S2 Table.XLS",
+"boy": 58880,
+"lis": "CC BY 4.0",
+"kim": "Darya S. Smirnova",
+"kay": "figshare 3915636"
+}
+]
+},
+{
+"h": [
+"savana",
+"Mirket",
+"Suricata suricatta",
+"otter:mirket",
+"z7831997"
+],
+"c": [
+{
+"url": "https://zenodo.org/api/records/7831997/files/FigureS2.tiff/content",
+"ad": "FigureS2.tiff",
+"boy": 17643334,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/FileS1_Recruitment_calls_sample_playback_track.wav/content",
+"ad": "FileS1_Recruitment_calls_sample_playback_track.wav",
+"boy": 3151700,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997",
+"dosya": "ses_ham/mirket_1.wav"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/FileS1_Recruitment_calls_sample_playback_track.pkf/content",
+"ad": "FileS1_Recruitment_calls_sample_playback_track.pkf",
+"boy": 98504,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/FileS2a_Speaker_comparison_sample_recording.wav/content",
+"ad": "FileS2a_Speaker_comparison_sample_recording.wav",
+"boy": 462104,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997",
+"dosya": "ses_ham/mirket_3.wav"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/ESMcaptions.docx/content",
+"ad": "ESMcaptions.docx",
+"boy": 13890,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S7_GD230320_CS_control_REC.mp4/content",
+"ad": "Video_S7_GD230320_CS_control_REC.mp4",
+"boy": 74152797,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S6_GH011217_PS_CC.MP4/content",
+"ad": "Video_S6_GH011217_PS_CC.MP4",
+"boy": 414811058,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S5_GH011220_CS_CC.MP4/content",
+"ad": "Video_S5_GH011220_CS_CC.MP4",
+"boy": 592909156,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S4_GH010191_PS_REC.mp4/content",
+"ad": "Video_S4_GH010191_PS_REC.mp4",
+"boy": 254486964,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S3_GH011231_PS_REC.MP4/content",
+"ad": "Video_S3_GH011231_PS_REC.MP4",
+"boy": 476090490,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S2_GH011227_CS_REC.mp4/content",
+"ad": "Video_S2_GH011227_CS_REC.mp4",
+"boy": 645563768,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/Video_S1_GH011201_CS_REC.mp4/content",
+"ad": "Video_S1_GH011201_CS_REC.mp4",
+"boy": 608499444,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/SupplementaryTables.docx/content",
+"ad": "SupplementaryTables.docx",
+"boy": 22376,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/FileS2b_call_labels_AVISOFT.txt/content",
+"ad": "FileS2b_call_labels_AVISOFT.txt",
+"boy": 257,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/FigureS3.tiff/content",
+"ad": "FigureS3.tiff",
+"boy": 8642750,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+},
+{
+"url": "https://zenodo.org/api/records/7831997/files/FigureS1.tiff/content",
+"ad": "FigureS1.tiff",
+"boy": 8642750,
+"lis": "cc-by-4.0",
+"kim": "Johnson-Ulrich, Lily",
+"kay": "zenodo.org/records/7831997"
+}
+]
+},
+{
+"h": [
+"savana",
+"Deve",
+"Camelus dromedarius",
+"camel",
+""
+],
+"c": []
+},
+{
+"h": [
+"savana",
+"Gergedan",
+"Rhinocerotidae",
+"rhinoceros",
+""
+],
+"c": []
+},
+{
+"h": [
+"savana",
+"Akbaba",
+"Gyps",
+"eagle:akbaba",
+"z20928812"
+],
+"c": [
+{
+"url": "https://zenodo.org/api/records/20928812/files/Proudfoot2026_RVdata.xlsx/content",
+"ad": "Proudfoot2026_RVdata.xlsx",
+"boy": 788950,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Proudfoot2026_RVcode.R/content",
+"ad": "Proudfoot2026_RVcode.R",
+"boy": 18470,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S15.%20MG%2034%20notes.wav/content",
+"ad": "Audio S15. MG 34 notes.wav",
+"boy": 291150,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_2.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S5.%20Provision%20Call.wav/content",
+"ad": "Audio S5. Provision Call.wav",
+"boy": 54792,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_3.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S7.%20Whistle-Hiss.wav/content",
+"ad": "Audio S7. Whistle-Hiss.wav",
+"boy": 161478,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_4.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S14.%20MG%207%20notes.wav/content",
+"ad": "Audio S14. MG 7 notes.wav",
+"boy": 80984,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_5.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S16.%20Screech.wav/content",
+"ad": "Audio S16. Screech.wav",
+"boy": 88160,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_6.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S1.%20Egg%20Call.wav/content",
+"ad": "Audio S1. Egg Call.wav",
+"boy": 19602,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_7.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S17.%20MG-Screech.wav/content",
+"ad": "Audio S17. MG-Screech.wav",
+"boy": 101410,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_8.wav"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Video%20S2.%20Egg%20Recording.mp4/content",
+"ad": "Video S2. Egg Recording.mp4",
+"boy": 6545933,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812",
+"dosya": "ses_ham/akbaba_9.mp4"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S3.%20Chick%20Begging%20Call.wav/content",
+"ad": "Audio S3. Chick Begging Call.wav",
+"boy": 32158,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S4.%20Juvenile%20Begging%20Call.wav/content",
+"ad": "Audio S4. Juvenile Begging Call.wav",
+"boy": 39658,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S11.%20MG%201%20note.wav/content",
+"ad": "Audio S11. MG 1 note.wav",
+"boy": 13300,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S13.%20MG%204%20notes.wav/content",
+"ad": "Audio S13. MG 4 notes.wav",
+"boy": 38030,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S8.%20Bray.wav/content",
+"ad": "Audio S8. Bray.wav",
+"boy": 214452,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S2.%20Chick%20Call.wav/content",
+"ad": "Audio S2. Chick Call.wav",
+"boy": 15436,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S9.%20Bray-Hiss.wav/content",
+"ad": "Audio S9. Bray-Hiss.wav",
+"boy": 185670,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S6.%20Hiss.wav/content",
+"ad": "Audio S6. Hiss.wav",
+"boy": 140278,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S12.%20MG%202%20notes.wav/content",
+"ad": "Audio S12. MG 2 notes.wav",
+"boy": 20918,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S10.%20MG%205%20notes.wav/content",
+"ad": "Audio S10. MG 5 notes.wav",
+"boy": 53350,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S18.%20Groan.wav/content",
+"ad": "Audio S18. Groan.wav",
+"boy": 52834,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S19.%20Grunt.wav/content",
+"ad": "Audio S19. Grunt.wav",
+"boy": 34444,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S20.%20Sex%20Groan%20-%20Copulation%20Bout.wav/content",
+"ad": "Audio S20. Sex Groan - Copulation Bout.wav",
+"boy": 2656394,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Video%20S1.%20Feeding%20Interactions.mp4/content",
+"ad": "Video S1. Feeding Interactions.mp4",
+"boy": 56273190,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+},
+{
+"url": "https://zenodo.org/api/records/20928812/files/Audio%20S21.%20Small%20Groan.wav/content",
+"ad": "Audio S21. Small Groan.wav",
+"boy": 77296,
+"lis": "cc-by-4.0",
+"kim": "Proudfoot, Connor",
+"kay": "zenodo.org/records/20928812"
+}
+]
+},
+{
+"h": [
+"savana",
+"Leopar",
+"Panthera pardus",
+"leopard",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2100673.wav?1785686836",
+"lis": "cc-by",
+"kim": "(c) P Jeganathan, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/387570836",
+"tur": "Panthera pardus",
+"dosya": "ses_ham/leopar_0.wav"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Kaplan",
+"Panthera tigris",
+"tiger",
+"f4738078"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/7740052",
+"ad": "tbio_a_1272003_sm1561.wav",
+"boy": 728760,
+"lis": "CC BY 4.0",
+"kim": "Shanna J. Rose",
+"kay": "figshare 4738078",
+"dosya": "ses_ham/kaplan_0.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/7740064",
+"ad": "tbio_a_1272003_sm1560.wav",
+"boy": 1252884,
+"lis": "CC BY 4.0",
+"kim": "Shanna J. Rose",
+"kay": "figshare 4738078",
+"dosya": "ses_ham/kaplan_1.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/7740079",
+"ad": "tbio_a_1272003_sm1557.wav",
+"boy": 2491940,
+"lis": "CC BY 4.0",
+"kim": "Shanna J. Rose",
+"kay": "figshare 4738078",
+"dosya": "ses_ham/kaplan_2.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/7740088",
+"ad": "tbio_a_1272003_sm1556.wav",
+"boy": 495208,
+"lis": "CC BY 4.0",
+"kim": "Shanna J. Rose",
+"kay": "figshare 4738078",
+"dosya": "ses_ham/kaplan_3.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/7740097",
+"ad": "tbio_a_1272003_sm1553.wav",
+"boy": 913708,
+"lis": "CC BY 4.0",
+"kim": "Shanna J. Rose",
+"kay": "figshare 4738078",
+"dosya": "ses_ham/kaplan_4.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/7740115",
+"ad": "tbio_a_1272003_sm1550.pdf",
+"boy": 346980,
+"lis": "CC BY 4.0",
+"kim": "Shanna J. Rose",
+"kay": "figshare 4738078"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Şempanze",
+"Pan troglodytes",
+"monkey-face",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1242644.m4a?1730533652",
+"lis": "cc-by",
+"kim": "(c) Elliot Greiner, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/250108651",
+"tur": "Pan troglodytes",
+"dosya": "ses_ham/sempanze_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1073686.m4a?1717330530",
+"lis": "cc-by",
+"kim": "(c) Elliot Greiner, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/219972298",
+"tur": "Pan troglodytes schweinfurthii",
+"dosya": "ses_ham/sempanze_1.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1112283.m4a?1719577300",
+"lis": "cc-by",
+"kim": "(c) Elliot Greiner, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/225701024",
+"tur": "Pan troglodytes schweinfurthii",
+"dosya": "ses_ham/sempanze_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1686746.m4a?1762333349",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/325001961",
+"tur": "Pan troglodytes",
+"dosya": "ses_ham/sempanze_3.m4a"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Goril",
+"Gorilla",
+"gorilla",
+""
+],
+"c": []
+},
+{
+"h": [
+"tropik",
+"Orangutan",
+"Pongo",
+"orangutan",
+""
+],
+"c": []
+},
+{
+"h": [
+"tropik",
+"Gibon",
+"Hylobatidae",
+"monkey:gibon",
+"i268522943"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1360837.wav?1743761514",
+"lis": "cc-by",
+"kim": "(c) Ashwin Viswanathan, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/268522943",
+"tur": "Hylobates lar",
+"dosya": "ses_ham/gibon_0.wav"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Uluyan maymun",
+"Alouatta",
+"monkey:uluyan",
+"i21203517"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/32264.m4a?1648750225",
+"lis": "cc-by",
+"kim": "(c) Don Loarie, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/21203517",
+"tur": "Alouatta palliata",
+"dosya": "ses_ham/uluyan_maymun_0.m4a"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Papağan",
+"Psittacidae",
+"parrot",
+"i257717037"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1281609.m4a?1736272315",
+"lis": "cc-by",
+"kim": "(c) keesgroenendijk, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/257717037",
+"tur": "Ara macao",
+"dosya": "ses_ham/papagan_0.m4a"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Tavus kuşu",
+"Pavo cristatus",
+"peacock",
+"i326637676"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1694674.wav?1763223535",
+"lis": "cc-by",
+"kim": "(c) Ram Dayal Vaishnav, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/326637676",
+"tur": "Pavo cristatus",
+"dosya": "ses_ham/tavus_kusu_0.wav"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Kukabura",
+"Dacelo novaeguineae",
+"bird:kukabura",
+"i66284585"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/152887.m4a?1607413492",
+"lis": "cc-by",
+"kim": "(c) graeme lunt, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/66284585",
+"tur": "Dacelo novaeguineae",
+"dosya": "ses_ham/kukabura_0.m4a"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Tukan",
+"Ramphastidae",
+"bird:tukan",
+""
+],
+"c": []
+},
+{
+"h": [
+"tropik",
+"Panda",
+"Ailuropoda melanoleuca",
+"panda",
+"f11226710"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/19820723",
+"ad": "pone.0225772.s001.wav",
+"boy": 52042,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710",
+"dosya": "ses_ham/panda_0.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/19820726",
+"ad": "pone.0225772.s002.wav",
+"boy": 41004,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710",
+"dosya": "ses_ham/panda_1.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/19820729",
+"ad": "pone.0225772.s003.wav",
+"boy": 214594,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710",
+"dosya": "ses_ham/panda_2.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/19820732",
+"ad": "pone.0225772.s004.wav",
+"boy": 30044,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710",
+"dosya": "ses_ham/panda_3.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/19820738",
+"ad": "pone.0225772.s005.wav",
+"boy": 53804,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710",
+"dosya": "ses_ham/panda_4.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/19820741",
+"ad": "pone.0225772.s006.wav",
+"boy": 153764,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710",
+"dosya": "ses_ham/panda_5.wav"
+},
+{
+"url": "https://ndownloader.figshare.com/files/19820744",
+"ad": "pone.0225772.s007.xlsx",
+"boy": 124244,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 11226710"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Kızıl panda",
+"Ailurus fulgens",
+"raccoon:kizil",
+"f3145855"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/4901311",
+"ad": "AB_2493_Cao et al_Supplementary_Video 01.MTS",
+"boy": 21626880,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_0.mts"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901314",
+"ad": "AB_2493_Cao et al_Supplementary_Video 02.mp4",
+"boy": 5331927,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_1.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901317",
+"ad": "AB_2493_Cao et al_Supplementary_Video 03.mp4",
+"boy": 2724810,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_2.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901320",
+"ad": "AB_2493_Cao et al_Supplementary_Video 04.mp4",
+"boy": 5651180,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_3.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901323",
+"ad": "AB_2493_Cao et al_Supplementary_Video 05.mp4",
+"boy": 3730956,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_4.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901326",
+"ad": "AB_2493_Cao et al_Supplementary_Video 06.mp4",
+"boy": 8896578,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_5.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901329",
+"ad": "AB_2493_Cao et al_Supplementary_Video 07.mp4",
+"boy": 13080501,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_6.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901332",
+"ad": "AB_2493_Cao et al_Supplementary_Video 08.mp4",
+"boy": 4182505,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855",
+"dosya": "ses_ham/kizil_panda_7.mp4"
+},
+{
+"url": "https://ndownloader.figshare.com/files/4901335",
+"ad": "AB_2493_Cao et al_Supplementary_Videos_captions.pdf",
+"boy": 89032,
+"lis": "CC BY 4.0",
+"kim": "Dandan Cao",
+"kay": "figshare 3145855"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Koala",
+"Phascolarctos cinereus",
+"koala",
+"f136520"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/387501",
+"ad": "Movie_S1.mov",
+"boy": 16782086,
+"lis": "CC BY 4.0",
+"kim": "Benjamin D. Charlton",
+"kay": "figshare 136520",
+"dosya": "ses_ham/koala_0.mov"
+}
+]
+},
+{
+"h": [
+"tropik",
+"Tembel hayvan",
+"Bradypus",
+"sloth",
+""
+],
+"c": []
+},
+{
+"h": [
+"tropik",
+"Lemur",
+"Lemuridae",
+"raccoon:lemur",
+""
+],
+"c": []
+},
+{
+"h": [
+"dag",
+"Dağ keçisi",
+"Capra ibex",
+"goat:dag",
+"i229027580"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1130820.wav?1720880153",
+"lis": "cc-by",
+"kim": "(c) Valentin Moser, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/229027580",
+"tur": "Capra ibex",
+"dosya": "ses_ham/dag_kecisi_0.wav"
+}
+]
+},
+{
+"h": [
+"dag",
+"Dağ sıçanı",
+"Marmota",
+"beaver:marmot",
+"i297856977"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1568168.m4a?1752478021",
+"lis": "cc-by",
+"kim": "(c) Yi CHEN, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/297856977",
+"tur": "Marmota marmota",
+"dosya": "ses_ham/dag_sicani_0.m4a"
+}
+]
+},
+{
+"h": [
+"dag",
+"Pika",
+"Ochotona",
+"hamster:pika",
+"i194318054"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/861942.m4a?1702944941",
+"lis": "cc-by",
+"kim": "(c) Mark Pollock, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/194318054",
+"tur": "Ochotona princeps",
+"dosya": "ses_ham/pika_0.m4a"
+}
+]
+},
+{
+"h": [
+"dag",
+"Kartal",
+"Haliaeetus leucocephalus",
+"eagle",
+"i132349138"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/526707.m4a?1661474134",
+"lis": "cc-by",
+"kim": "(c) LJ Moore-McClelland, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/132349138",
+"tur": "Aquila chrysaetos",
+"dosya": "ses_ham/kartal_0.m4a"
+}
+]
+},
+{
+"h": [
+"dag",
+"Mus geyiği",
+"Alces alces",
+"moose",
+"i242675165"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1205112.m4a?1726753247",
+"lis": "cc-by",
+"kim": "(c) Linda Lötjönen, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/242675165",
+"tur": "Alces alces",
+"dosya": "ses_ham/mus_geyigi_0.m4a"
+}
+]
+},
+{
+"h": [
+"dag",
+"Puma",
+"Puma concolor",
+"leopard:puma",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/106462.mp3?1592022794",
+"lis": "cc-by",
+"kim": "(c) Logan J.L. Bradley, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/49405380",
+"tur": "Puma concolor couguar",
+"dosya": "ses_ham/puma_0.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1907717.wav?1777343843",
+"lis": "cc-by",
+"kim": "(c) L Reid, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/355877320",
+"tur": "Puma concolor",
+"dosya": "ses_ham/puma_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2247903.wav?1796170986",
+"lis": "cc-by",
+"kim": "(c) L Reid, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/418165750",
+"tur": "Puma concolor",
+"dosya": "ses_ham/puma_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2247957.wav?1796174413",
+"lis": "cc-by",
+"kim": "(c) L Reid, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/418165750",
+"tur": "Puma concolor",
+"dosya": "ses_ham/puma_3.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2175603.mp3?1790540303",
+"lis": "cc-by",
+"kim": "(c) Gabriel lima, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/403984153",
+"tur": "Puma concolor concolor",
+"dosya": "ses_ham/puma_4.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/31044.wav?1549701696",
+"lis": "cc-by",
+"kim": "(c) José Garrido, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/20220193",
+"tur": "Puma concolor",
+"dosya": "ses_ham/puma_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1189983.m4a?1725118588",
+"lis": "cc-by",
+"kim": "(c) Martin Mortensen, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/238981410",
+"tur": "Puma concolor",
+"dosya": "ses_ham/puma_6.m4a"
+}
+]
+},
+{
+"h": [
+"dag",
+"Lama",
+"Lama glama",
+"llama",
+""
+],
+"c": []
+},
+{
+"h": [
+"dag",
+"Bizon",
+"Bison bison",
+"bison",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2125578.m4a?1787146064",
+"lis": "cc-by",
+"kim": "(c) Cody Stricker, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/392647177",
+"tur": "Bos bison",
+"dosya": "ses_ham/bizon_0.m4a"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Balina",
+"Megaptera novaeangliae",
+"whale",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/372251.m4a?1647468999",
+"lis": "cc-by",
+"kim": "(c) Dan Schofield, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/108757163",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_0.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/64596.mp3?1585416829",
+"lis": "cc-by",
+"kim": "(c) Tuoichen, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/40897361",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_1.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/55616.mp3?1579824988",
+"lis": "cc-by",
+"kim": "(c) Tuoichen, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/37900584",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_2.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/600415.m4a?1676826400",
+"lis": "cc-by",
+"kim": "(c) Jane Weeden, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/149146228",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2269981.wav?1798154143",
+"lis": "cc-by",
+"kim": "(c) Konshau Duman, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/421682614",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_4.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2269983.wav?1798154146",
+"lis": "cc-by",
+"kim": "(c) Konshau Duman, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/421682614",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1582536.wav?1753543636",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/301130821",
+"tur": "Megaptera novaeangliae",
+"dosya": "ses_ham/balina_6.wav"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Yunus",
+"Tursiops truncatus",
+"dolphin",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/858529.mp3?1702218828",
+"lis": "cc-by",
+"kim": "(c) 胡正恆(Jackson Hu), some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/193598870",
+"tur": "Tursiops truncatus",
+"dosya": "ses_ham/yunus_0.mp3"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Katil balina",
+"Orcinus orca",
+"dolphin:orka",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/710312.wav?1684910207",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/163442616",
+"tur": "Orcinus orca",
+"dosya": "ses_ham/katil_balina_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/710313.wav?1684910219",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/163442616",
+"tur": "Orcinus orca",
+"dosya": "ses_ham/katil_balina_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/710314.wav?1684910221",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/163442616",
+"tur": "Orcinus orca",
+"dosya": "ses_ham/katil_balina_2.wav"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Deniz gergedanı",
+"Monodon monoceros",
+"whale:nargil",
+"f16526918"
+],
+"c": [
+{
+"url": "https://ndownloader.figshare.com/files/30559682",
+"ad": "pone.0254393.s003.wav",
+"boy": 358110,
+"lis": "CC BY 4.0",
+"kim": "Audra E. Ames",
+"kay": "figshare 16526918",
+"dosya": "ses_ham/deniz_gergedani_0.wav"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Fok",
+"Phocidae",
+"seal",
+"i130967429"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/521084.wav?1660588196",
+"lis": "cc-by",
+"kim": "(c) Daniel Linzbauer, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/130967429",
+"tur": "Halichoerus grypus",
+"dosya": "ses_ham/fok_0.wav"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Deniz aslanı",
+"Zalophus",
+"seal:aslan",
+"i145868221"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/581289.mp3?1672886470",
+"lis": "cc-by",
+"kim": "(c) Charla, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/145868221",
+"tur": "Zalophus californianus",
+"dosya": "ses_ham/deniz_aslani_0.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/581290.mp3?1672886470",
+"lis": "cc-by",
+"kim": "(c) Charla, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/145868221",
+"tur": "Zalophus californianus",
+"dosya": "ses_ham/deniz_aslani_1.mp3"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Mors",
+"Odobenus rosmarus",
+"seal:mors",
+""
+],
+"c": []
+},
+{
+"h": [
+"deniz",
+"Penguen",
+"Spheniscidae",
+"penguin",
+""
+],
+"c": []
+},
+{
+"h": [
+"deniz",
+"Deniz papağanı",
+"Fratercula arctica",
+"penguin:papagan",
+"i167903634"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/742086.wav?1687019006",
+"lis": "cc-by",
+"kim": "(c) Steve Lawson, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/167903634",
+"tur": "Fratercula arctica",
+"dosya": "ses_ham/deniz_papagani_0.wav"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Martı",
+"Laridae",
+"dove:marti",
+"i406608215"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2188480.wav?1791397135",
+"lis": "cc-by",
+"kim": "(c) Sam Hambly, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/406608215",
+"tur": "Larus argentatus",
+"dosya": "ses_ham/marti_0.wav"
+}
+]
+},
+{
+"h": [
+"deniz",
+"Kutup ayısı",
+"Ursus maritimus",
+"polar-bear",
+""
+],
+"c": []
+},
+{
+"h": [
+"gece",
+"Baykuş",
+"Strix",
+"owl",
+"i338259278"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1764481.wav?1770854877",
+"lis": "cc-by",
+"kim": "(c) Albert Rainbow, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/338259278",
+"tur": "Strix aluco",
+"dosya": "ses_ham/baykus_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1764480.wav?1770854877",
+"lis": "cc-by",
+"kim": "(c) Albert Rainbow, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/338259278",
+"tur": "Strix aluco",
+"dosya": "ses_ham/baykus_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1764482.wav?1770854879",
+"lis": "cc-by",
+"kim": "(c) Albert Rainbow, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/338259278",
+"tur": "Strix aluco",
+"dosya": "ses_ham/baykus_2.wav"
+}
+]
+},
+{
+"h": [
+"gece",
+"Peçeli baykuş",
+"Tyto",
+"owl:peceli",
+"i79285224"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/225360.mp3?1621354378",
+"lis": "cc-by",
+"kim": "(c) Valentín Alfano, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/79285224",
+"tur": "Tyto furcata tuidara",
+"dosya": "ses_ham/peceli_baykus_0.mp3"
+}
+]
+},
+{
+"h": [
+"gece",
+"Bülbül",
+"Luscinia",
+"bird:bulbul",
+"i378367077"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2057865.m4a?1783253392",
+"lis": "cc-by",
+"kim": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/378367077",
+"tur": "Luscinia megarhynchos",
+"dosya": "ses_ham/bulbul_0.m4a"
+}
+]
+},
+{
+"h": [
+"gece",
+"Cırcır böceği",
+"Gryllidae",
+"cricket:kahve",
+"i363115396"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1963172.wav?1779212806",
+"lis": "cc-by",
+"kim": "(c) Brenda Black, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/363115396",
+"tur": "Gryllus campestris",
+"dosya": "ses_ham/circir_bocegi_0.wav"
+}
+]
+},
+{
+"h": [
+"gece",
+"Kır kurdu",
+"Canis latrans",
+"wolf:kir",
+"i212919176"
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/1012608.wav?1714666677",
+"lis": "cc-by",
+"kim": "(c) Mary Krieger, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/212919176",
+"tur": "Canis latrans",
+"dosya": "ses_ham/kir_kurdu_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1012610.wav?1714666678",
+"lis": "cc-by",
+"kim": "(c) Mary Krieger, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/212919176",
+"tur": "Canis latrans",
+"dosya": "ses_ham/kir_kurdu_1.wav"
+}
+]
+},
+{
+"h": [
+"gece",
+"Yarasa",
+"Chiroptera",
+"bat",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2208260.wav?1792902213",
+"lis": "cc-by",
+"kim": "(c) Valentin Moser, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/410653477",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/182439.mp3?1617644360",
+"lis": "cc-by",
+"kim": "(c) Paolo Zucca, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/73028659",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_1.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1061201.wav?1716734693",
+"lis": "cc-by",
+"kim": "(c) Arky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/218382477",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_2.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1797233.m4a?1772993555",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/341920395",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_3.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2089196.mp3?1785056563",
+"lis": "cc-by",
+"kim": "(c) carnifex, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/385191129",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_4.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/920651.wav?1709823764",
+"lis": "cc-by",
+"kim": "(c) Arky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/201577493",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_5.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/877262.wav?1705430593",
+"lis": "cc-by",
+"kim": "(c) Arky, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/196855111",
+"tur": "Chiroptera",
+"dosya": "ses_ham/yarasa_6.wav"
+}
+]
+},
+{
+"h": [
+"gece",
+"Kirpi",
+"Erinaceus",
+"hedgehog",
+""
+],
+"c": [
+{
+"url": "https://static.inaturalist.org/sounds/2209835.wav?1793035734",
+"lis": "cc-by",
+"kim": "(c) Yves Bas, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/411003536",
+"tur": "Erinaceus europaeus",
+"dosya": "ses_ham/kirpi_0.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1985633.wav?1779986979",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/366082636",
+"tur": "Erinaceus europaeus",
+"dosya": "ses_ham/kirpi_1.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/296126.m4a?1629832356",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/92359470",
+"tur": "Erinaceus roumanicus",
+"dosya": "ses_ham/kirpi_2.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/496601.mp3?1657529883",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/125755330",
+"tur": "Erinaceus europaeus",
+"dosya": "ses_ham/kirpi_3.mp3"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1566128.wav?1752357714",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/297413268",
+"tur": "Erinaceus europaeus",
+"dosya": "ses_ham/kirpi_4.wav"
+},
+{
+"url": "https://static.inaturalist.org/sounds/2171224.m4a?1790284090",
+"lis": "cc-by",
+"kim": "(c) Jenn Wren, some rights reserved (CC BY)",
+"kay": "inaturalist.org/observations/403107732",
+"tur": "Erinaceus europaeus",
+"dosya": "ses_ham/kirpi_5.m4a"
+},
+{
+"url": "https://static.inaturalist.org/sounds/1096935.mp3?1718562824",
+"lis": "cc0",
+"kim": "no rights reserved",
+"kay": "inaturalist.org/observations/223161425",
+"tur": "Erinaceus roumanicus",
+"dosya": "ses_ham/kirpi_6.mp3"
+}
+]
+}
+]

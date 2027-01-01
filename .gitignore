@@ -13,3 +13,8 @@ ekin-pekmez-film/kontrol/
 *.mp4
 # Herkese açık depoya konmayan referans fotoğraf
 *.webp
+100-hayvan/ses_ham/
+100-hayvan/parca/
+100-hayvan/*.npy
+100-hayvan/*.log
+100-hayvan/liste.txt

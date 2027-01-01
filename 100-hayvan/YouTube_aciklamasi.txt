@@ -1,0 +1,110 @@
+88 Hayvan ve Gerçek Sesleri | Çocuklar İçin Hayvan Sesleri Animasyonu
+
+Çiftlikten denize, ormandan geceye: 88 hayvan ve gerçek sesleri! Her bölümün sonunda "Bu ses kimin?" oyunu var.
+Hayvan sesleri gerçek kayıtlardır. Görüntüler animasyondur.
+
+00:00 Merhaba!
+00:07 Çiftlik
+01:36 Orman
+02:52 Bahçe
+04:14 Göl
+05:43 Savana ve çöl
+07:06 Sık ormanlar
+08:22 Dağ
+09:19 Deniz ve buz
+10:22 Gece
+11:19 Hoşça kalın
+
+SES KAYNAKLARI (kayıtlar kısaltıldı, gürültüsü azaltıldı ve ses düzeyi ayarlandı)
+Yalnız numara: inaturalist.org/observations/NUMARA. CC0 yazmayanlar CC BY 4.0.
+İnek: Ashwin A 364182468
+Koyun: E. A. 399915832
+Keçi: E. A. 293491360
+At: Tristan Jobin 359710238
+Eşek: E. A. 316066051
+Domuz: Bryce 237173000
+Horoz: Wich'yanan L 110186322
+Tavuk: miel00 289662230
+Civciv: Changhong Wang zenodo.org/records/6655837
+Ördek: E. A. 260507226
+Kaz: Eric Knight 339362461
+Hindi: William J. Deml 268833566
+Kurt: Gabriele Pradelli 184719546
+Tilki: Tommy Andriollo 374451863
+Geyik: andrew_skotnicki 138361274
+Sincap: Mary Krieger 227262299
+Rakun: Thomas Koffel 43169951
+Yaban domuzu: Yves Bas 421194802
+Vaşak: Christoph Moning 70611896
+Oklu kirpi: Alysa Joaquin 10674531
+Ağaçkakan: Markus Krieger 109054490
+Guguk kuşu: Marcel Kronister 350582813
+Köpek: Roman A. Lagazyuk (Роман А. Лагазю 190266289
+Kedi: no rights reserved 342887103 CC0
+Serçe: Sam Eh 294598634
+Karga: bluefeathers 407135551
+Saksağan: E. A. 112972294
+Sığırcık: Andrew Skotnicki 269169812
+Mavi alakarga: Jennifer Rycenga 403279990
+Sinek kuşu: Alex Shepard 234529206
+Bal arısı: E. A. 199373584
+Çekirge: Kieran Roy Powell 232314606
+Güvercin: Ashwin 257111833
+Kurbağa: Дмитрий Дунин 165352099
+Kara kurbağası: Leonardo Rapisarda 153947064
+Yeşilbaş ördek: Pavel Borodin 185026410
+Turna: Sean Frey 391288481
+Leylek: Yves Bas 107577758
+Yalıçapkını: Jeremy Barker 64785851
+Flamingo: Konshau Duman 397710350
+Kunduz: Richard Littauer 102896015
+Su samuru: Konshau Duman 334674995
+Manda: Ashwin A 249871642
+Su aygırı: Tuoichen 47189274
+Kuğu: Mason Holum 256058065
+Aslan: no rights reserved 303066452 CC0
+Fil: Evelyn Fuchs figshare 17070701
+Zürafa: Elena Volodina figshare 5771502
+Zebra: no rights reserved 293825875 CC0
+Sırtlan: i_c_riddell 414855903
+Antilop: Jono 391056098
+Babun: Valentin Moser 337826872
+Çita: Darya S. Smirnova figshare 3915636
+Mirket: Johnson-Ulrich zenodo.org/records/7831997
+Akbaba: Proudfoot zenodo.org/records/20928812
+Leopar: P Jeganathan 387570836
+Kaplan: Shanna J. Rose figshare 4738078
+Şempanze: no rights reserved 325001961 CC0
+Gibon: Ashwin Viswanathan 268522943
+Uluyan maymun: Don Loarie 21203517
+Papağan: keesgroenendijk 257717037
+Tavus kuşu: Ram Dayal Vaishnav 326637676
+Kukabura: graeme lunt 66284585
+Panda: Benjamin D. Charlton figshare 11226710
+Kızıl panda: Dandan Cao figshare 3145855
+Koala: Benjamin D. Charlton figshare 136520
+Dağ keçisi: Valentin Moser 229027580
+Dağ sıçanı: Yi CHEN 297856977
+Pika: no rights reserved 339851 CC0
+Kartal: LJ Moore-McClelland 132349138
+Mus geyiği: Linda Lötjönen 242675165
+Puma: José Garrido 20220193
+Bizon: Cody Stricker 392647177
+Balina: Dan Schofield 108757163
+Yunus: 胡正恆(Jackson Hu) 193598870
+Katil balina: no rights reserved 163442616 CC0
+Deniz gergedanı: Audra E. Ames figshare 16526918
+Fok: Daniel Linzbauer 130967429
+Deniz aslanı: Charla 145868221
+Deniz papağanı: Steve Lawson 167903634
+Martı: Sam Hambly 406608215
+Baykuş: Albert Rainbow 338259278
+Peçeli baykuş: Valentín Alfano 79285224
+Bülbül: Gianni Del Bufalo bygdb 270979145
+Cırcır böceği: Brenda Black 363115396
+Kır kurdu: Mary Krieger 212919176
+Yarasa: carnifex 385191129
+Kirpi: no rights reserved 125755330 CC0
+
+Lisans: creativecommons.org/licenses/by/4.0
+Çizimler: Microsoft Fluent Emoji (MIT) üzerine uyarlama. Yazı tipi: Baloo 2 (OFL). Müzik: bu video için üretildi.
