@@ -2,7 +2,7 @@
 import glob,json,os,sys,numpy as np
 from PIL import Image
 from multiprocessing import Pool
-KOK=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));K=KOK+'/kareler/';ESIK=30
+KOK=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));K=KOK+'/kareler/';ESIK=45
 def g(f): return np.asarray(Image.open(f).convert('L').resize((240,136),Image.BOX)).astype(np.float32)
 def pair(a,b):
     # genel kamera kayması çıkarıldıktan sonra blok bazında kalan fark

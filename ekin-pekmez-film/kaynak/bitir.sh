@@ -1,6 +1,6 @@
 #!/bin/bash
 # render.sh bittikten sonra: hızlı anların gerçek ara kareleri, montaj ve kalite denetimi.
-set -e
+set -e  # adımlar sırayla; var olan dosyalar atlanır
 cd "$(dirname "$0")"; export PYTHONDONTWRITEBYTECODE=1 PYTHONWARNINGS=ignore
 mkdir -p ../kontrol ../cikti ../kareler_ara
 [ -e hizli.json ] || python3 hizli_kareler.py
