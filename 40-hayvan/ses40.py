@@ -26,7 +26,7 @@ def muzik(T, O):
                 if rng.random() < .88: ek(t+r*v, nota(kok+12+n, v*2, en), .15)
             t += 4*v; k += 1
     return m[:int(T*SR)]
-SAKIN = {'shark': .55, 'butterfly': .55, 'bee': .7, 'snake': .75, 'lion': .9, 'tiger': .9, 'crocodile': .85, 'bear': .9}
+SAKIN = {'shark': .55, 'butterfly': .55, 'bee': .7, 'snake': .75, 'lion': .9, 'tiger': .9, 'crocodile': 1.25, 'dolphin': 1.35, 'giraffe': 1.15, 'penguin': 1.15, 'bear': .9}
 if __name__ == '__main__':
     O, T = plan(); N = int(T*SR); h = np.zeros(N); ef = np.zeros(N)
     for o in O: o['b'] = o.get('no', 1 if o['tur'] == 'giris' else 40)-1 >> 3
@@ -39,9 +39,11 @@ if __name__ == '__main__':
             w = rng.normal(size=int(.45*SR))*np.hanning(int(.45*SR))**2; koy(sosfilt(butter(2, [500, 2600], 'band', fs=SR, output='sos'), w), o['t']-.02, ef, .035)
         else:
             for i, n in enumerate([67, 72, 76, 79, 84]): koy(nota(n, 1.2, 'marimba'), o['t']+.5+i*.13, ef, .10)
-    z = np.sqrt(np.maximum(0, uniform_filter1d(h**2, 2400))); var = uniform_filter1d((uniform_filter1d(h**2, 24000) > 1e-6).astype(float), 14400); mu *= 1-.74*np.clip(var*1.3, 0, 1)
+    z = np.sqrt(np.maximum(0, uniform_filter1d(h**2, 2400))); var = uniform_filter1d((uniform_filter1d(h**2, 24000) > 1e-6).astype(float), 14400); mu *= 1-.9*np.clip(var*1.3, 0, 1)
     fd = np.ones(N); fd[:SR//2] = np.linspace(0, 1, SR//2); fd[-int(2.5*SR):] = np.linspace(1, 0, int(2.5*SR)); mu *= fd
     ir = np.random.default_rng(1).normal(size=int(.5*SR))*np.exp(-np.arange(int(.5*SR))/SR*9); ir /= np.sqrt((ir**2).sum()); mu = mu+.16*fftconvolve(mu, ir)[:N]
+    for o in O:
+        if o['tur'] == 'hayvan': q = slice(int((o['t']+SB)*SR), int((o['t']+SB+2.8)*SR)); print(o['en'], round(10*np.log10(np.percentile(uniform_filter1d(h[q]**2, 4800), 85)/(np.mean((mu[q]*.34)**2)+1e-12)), 1), end=' dB | ')
     x = h+mu*.34+ef; x = np.tanh(x/.8)*.8; y = np.stack([x, x], 1); d = int(.011*SR); y[d:, 1] += .05*mu[:-d]; y = np.stack([sosfilt(butter(8, 16000, 'low', fs=SR, output='sos'), y[:, c]) for c in (0, 1)], 1); y = np.clip(y, -.82, .82)
     sf.write('karisim.wav', y, SR, subtype='PCM_16'); k = np.clip(z[::SR//30]/.17, 0, 1.2); k = np.maximum(k, 0)
     for o in O:
