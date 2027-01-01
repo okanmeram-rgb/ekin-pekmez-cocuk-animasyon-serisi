@@ -5,6 +5,7 @@
 # Üretilen dosyalar (koddan yeniden oluşturulur)
 __pycache__/
 ekin-pekmez-film/kareler/
+ekin-pekmez-film/kareler_ara/
 ekin-pekmez-film/ara/
 ekin-pekmez-film/cikti/
 ekin-pekmez-film/kontrol/

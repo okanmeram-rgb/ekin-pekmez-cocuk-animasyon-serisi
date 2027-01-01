@@ -1,6 +1,7 @@
 """Kareleri 24 fps, 1920x1080 filme dönüştürür: ara kare, büyütme, ışıma, geçişler, jenerik, ses."""
 import os, subprocess, sys
 import numpy as np
+import glob
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFont
 from film import DUR
@@ -10,10 +11,18 @@ def plan(n, hedef):
     """12 pozu hareket dengelemeyle 24 kareye çıkarır; ışıma, hafif keskinlik ve renk ekler."""
     N = round(DUR[n-1]*12); g = f'{KOK}/kareler/{n:02d}_%03d.png'
     assert all(os.path.exists(g % i) for i in range(N)), f'plan {n} eksik'
-    f = (f"[0:v]tpad=stop_mode=clone:stop=3,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:me=umh:vsbmc=1:scd=none,trim=end_frame={2*N},setpts=PTS-STARTPTS,"
-         f"scale={W}:{H}:flags=lanczos,unsharp=5:5:.45,format=gbrp,split[a][b];[b]scale=480:270,curves=all='0/0 .74/0 .9/.45 1/1',gblur=sigma=9,scale={W}:{H}:flags=bicubic[g];"
+    # 1) yavaş geçişler: hareket dengelemeli ara kare  2) hızlı geçişler: kareler_ara içindeki gerçek çizim
+    w, h = 960, 540; gercek = {int(os.path.basename(p)[3:6]): p for p in glob.glob(f'{KOK}/kareler_ara/{n:02d}_???.png')}
+    oku = subprocess.Popen([*map(str, ('ffmpeg', '-v', 'error', '-framerate', 12, '-i', g, '-vf', f'tpad=stop_mode=clone:stop=3,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:me=umh:vsbmc=1:scd=none,trim=end_frame={2*N}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'))], stdout=subprocess.PIPE)
+    f = (f"[0:v]scale={W}:{H}:flags=lanczos,unsharp=5:5:.45,format=gbrp,split[a][b];[b]scale=480:270,curves=all='0/0 .74/0 .9/.45 1/1',gblur=sigma=9,scale={W}:{H}:flags=bicubic[g];"
          f"[a][g]blend=all_mode=screen:all_opacity=.55,eq=saturation=1.08:contrast=1.02:gamma=1.05,vignette=PI/10,format=yuv420p[o]")
-    run('ffmpeg', '-v', 'error', '-y', '-framerate', 12, '-i', g, '-filter_complex', f, '-map', '[o]', '-r', 24, '-frames:v', 2*N, '-c:v', 'libx264', '-preset', 'fast', '-crf', 12, '-threads', 1, hedef+'.yarim.mp4'); os.replace(hedef+'.yarim.mp4', hedef)
+    yaz = subprocess.Popen([*map(str, ('ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', 24, '-i', '-', '-filter_complex', f, '-map', '[o]', '-frames:v', 2*N, '-c:v', 'libx264', '-preset', 'fast', '-crf', 12, '-threads', 1, hedef+'.yarim.mp4'))], stdin=subprocess.PIPE)
+    for k in range(2*N):
+        b = oku.stdout.read(w*h*3); assert len(b) == w*h*3, f'plan {n} kare {k}'
+        if k % 2 == 0: b = np.asarray(Image.open(g % (k//2)).convert('RGB')).tobytes()
+        elif k//2 in gercek: b = np.asarray(Image.open(gercek[k//2]).convert('RGB')).tobytes()
+        yaz.stdin.write(b)
+    yaz.stdin.close(); oku.stdout.close(); oku.wait(); assert yaz.wait() == 0; os.replace(hedef+'.yarim.mp4', hedef)
 def yazi(metin, punto, renk, y, alt=None):
     im = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(im); F = f'{KOK}/kaynak/Baloo2.ttf'
     for m, p, r, yy in [(metin, punto, renk, y)]+([(alt, int(punto*.44), (255, 244, 220), y+punto*1.32)] if alt else []):

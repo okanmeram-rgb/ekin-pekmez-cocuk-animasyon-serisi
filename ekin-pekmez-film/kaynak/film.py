@@ -1,5 +1,5 @@
 """40 planın animasyonu ve render işçisi: python3 film.py <çıktı> <plan,plan|hepsi> [--adim N] [--kare t]"""
-import argparse, os, time
+import json, argparse, os, time
 from sets import *
 P12, TW = 12, 2*math.pi
 E_AT, K_AT = V3(-.24, -.06, .03), V3(.27, -.10, .028)
@@ -112,14 +112,15 @@ DUR = [5+1/6, 5.0]+[round(x*(271-5-31/6)/sum(RAW[2:])*12)/12 for x in RAW[2:]]; 
 # Her planın hareketi RAW süresine göre yazıldı; t bu süreye ölçeklenir.
 def frame(w, n, i): d = RAW[n-1]; t = i/P12*d/DUR[n-1]; w.reset(); w.show_star(); SHOTS[n](w, t, d)
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('plan'); a.add_argument('--kare'); a.add_argument('--bol', default='0/1'); a.add_argument('--spp', type=int); a.add_argument('--th', type=int, default=0); a.add_argument('--res', type=int, default=960); z = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('plan'); a.add_argument('--kare'); a.add_argument('--ara', help='hizli.json: yalnız bu geçişlerin gerçek ara karelerini çizer'); a.add_argument('--bol', default='0/1'); a.add_argument('--spp', type=int); a.add_argument('--th', type=int, default=0); a.add_argument('--res', type=int, default=960); z = a.parse_args()
     w = W(); cur = None; L = range(1, 41) if z.plan == 'hepsi' else [int(x) for x in z.plan.split(',')]; k, m = map(int, z.bol.split('/')); w.sc.render.resolution_x = z.res; w.sc.render.resolution_y = z.res*9//16
     if z.spp: w.sc.cycles.samples = z.spp
     if z.th: w.sc.render.threads_mode = 'FIXED'; w.sc.render.threads = z.th
     for n in L:
         N = round(DUR[n-1]*P12); F = [int(float(q)*(N-1)) for q in z.kare.split(',')] if z.kare is not None else range(k, N, m)
+        if z.ara: F = [j for q, j in json.load(open(z.ara)) if q == n]
         for i in F:
             p = f'{z.out}/{n:02d}_{i:03d}.png'
             if os.path.exists(p): continue
             if STAGE(n) != cur: cur = STAGE(n); w.stage(cur)
-            t0 = time.time(); frame(w, n, i); t1 = time.time(); w.sc.render.filepath = p+'.tmp.png'; bpy.ops.render.render(write_still=True); os.replace(p+'.tmp.png', p); print(f'KARE {n:02d}/{i} poz {t1-t0:.2f} render {time.time()-t1:.2f}', flush=True)
+            t0 = time.time(); frame(w, n, i+.5*bool(z.ara)); t1 = time.time(); w.sc.render.filepath = p+'.tmp.png'; bpy.ops.render.render(write_still=True); os.replace(p+'.tmp.png', p); print(f'KARE {n:02d}/{i} poz {t1-t0:.2f} render {time.time()-t1:.2f}', flush=True)

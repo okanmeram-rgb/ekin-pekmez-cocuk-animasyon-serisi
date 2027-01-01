@@ -12,7 +12,7 @@ Python 3, `bpy`, `numpy`, `scipy`, `scikit-image`, `Pillow` ve `ffmpeg` gerekir.
 
 1. `python3 ses.py ../ses/brielle_orijinal.m4a ../ses`: müzik, efekt ve karışım
 2. `./render.sh`: 3.252 kare; kaldığı yerden devam eder, GPU'suz 4 çekirdekte saatler sürer
-3. `./bitir.sh`: 1920x1080, 24 fps montaj ve kalite denetimi
+3. `./bitir.sh`: hızlı hareketlerin gerçek ara kareleri, 1920x1080 ve 24 fps montaj, kalite denetimi
 
 ## Depoda olmayanlar
 - `sohbet_gorseli.webp` (referans fotoğraf) bilerek eklenmedi; film üretimi için gerekmez.
