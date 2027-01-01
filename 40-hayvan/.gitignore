@@ -1,0 +1,8 @@
+ses_ham/
+sesler/
+kare/
+*.wav
+*.log
+__pycache__/
+adaylar*.json
+etiket*.json
