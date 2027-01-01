@@ -15,7 +15,7 @@ Python 3, `bpy`, `numpy`, `scipy`, `scikit-image`, `Pillow` ve `ffmpeg` gerekir.
 3. `./bitir.sh`: 1920x1080, 24 fps montaj ve kalite denetimi
 
 ## Depoda olmayanlar
-- `brielle_orijinal.m4a` (anlatıcı kaydı) ve `sohbet_gorseli.webp` (referans fotoğraf) bilerek eklenmedi. Ses dosyası `ekin-pekmez-film/ses/` ve `ekin-pekmez/bolumler/bolum_01/ses/` içine konur; o olmadan ses karışımı ve bazı testler çalışmaz.
+- `sohbet_gorseli.webp` (referans fotoğraf) bilerek eklenmedi; film üretimi için gerekmez.
 - Kareler, WAV ve MP4 dosyaları koddan üretildiği için eklenmedi.
 
 Yazı tipi: Baloo 2, SIL Open Font License (`ekin-pekmez-film/kaynak/Baloo2-OFL.txt`).

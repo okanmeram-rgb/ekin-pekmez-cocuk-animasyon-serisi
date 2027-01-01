@@ -10,6 +10,5 @@ ekin-pekmez-film/cikti/
 ekin-pekmez-film/kontrol/
 *.wav
 *.mp4
-# Herkese açık depoya konmayan kişisel dosyalar
+# Herkese açık depoya konmayan referans fotoğraf
 *.webp
-*.m4a
