@@ -11,7 +11,7 @@ def kirp(f,o):
     O.append(x[i:]); y=O[0]
     for z in O[1:]: n=min(240,len(y),len(z)); g=np.linspace(0,1,n); y=np.r_[y[:-n],y[-n:]*(1-g)+z[:n]*g,z[n:]]
     sf.write(o,y,sr); return len(y)/sr
-SEC={}
+SEC={'03':'ses/03_6.wav','16':'ses/16_7.wav','27':'ses/27_6.wav','31':'ses/31_5.wav','39':'ses/39_7.wav','53':'ses/53_7.wav','57':'ses/57_5.wav','62':'ses/62_7.wav'}
 V=[]; K=[]; t=0
 for c in C:
     n=c[0]; A=[f for f in P if f[4:6]==n and os.path.exists(Y+f)]; e=max(A,key=lambda f:P[f][0]-(.1 if P[f][1]<7 else 0)); e=SEC.get(n,e); d=kirp(Y+e,Y+f'sest/{n}.wav'); vb=1.0 if n=='01' else .3; s=vb+d+(1.1 if c[6] in('kedi','tilki','kurbaga','ayi') else 3.0 if n=='66' else 2.3 if c[6]=='hepsi' else float(os.environ.get('BOS','.62'))); s=max(s,2.7); bol=s>4.0
