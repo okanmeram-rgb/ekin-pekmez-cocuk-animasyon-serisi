@@ -14,7 +14,7 @@ def kirp(f,o):
 SEC={}
 V=[]; K=[]; t=0
 for c in C:
-    n=c[0]; A=[f for f in P if f[4:6]==n and os.path.exists(Y+f)]; e=max(A,key=lambda f:P[f][0]-(.1 if P[f][1]<7 else 0)); e=SEC.get(n,e); d=kirp(Y+e,Y+f'sest/{n}.wav'); vb=1.0 if n=='01' else .3; s=vb+d+(1.1 if c[6] in('kedi','tilki','kurbaga','ayi') else 3.0 if n=='66' else 2.3 if c[6]=='hepsi' else .62); s=max(s,2.7); bol=s>4.0
+    n=c[0]; A=[f for f in P if f[4:6]==n and os.path.exists(Y+f)]; e=max(A,key=lambda f:P[f][0]-(.1 if P[f][1]<7 else 0)); e=SEC.get(n,e); d=kirp(Y+e,Y+f'sest/{n}.wav'); vb=1.0 if n=='01' else .3; s=vb+d+(1.1 if c[6] in('kedi','tilki','kurbaga','ayi') else 3.0 if n=='66' else 2.3 if c[6]=='hepsi' else float(os.environ.get('BOS','.62'))); s=max(s,2.7); bol=s>4.0
     if s>4.0 and n not in YK: YK[n]=(.5,.45,1.35)
     kl=[]
     for i in range(2 if bol else 1):
